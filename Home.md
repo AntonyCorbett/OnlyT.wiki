@@ -8,4 +8,4 @@ Download and run the [OnlyTSetup.exe](https://github.com/AntonyCorbett/OnlyT/rel
 
 Optionally select a Timer window in the Settings page - this is used to project the timer on a display that is facing the speaker.
 
-Choose an Operating mode (currently only Manual and File-based are supported). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using teh increment and decrement buttons in the main window). In File-base mode you can specify an xml file containing the meeting items and store it in your Documents\OnlyT folder.
+Choose an Operating mode (currently only Manual and File-based are supported). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using the "increment" and "decrement" buttons in the main window). In File-based mode you can specify an xml file containing the meeting items and store it in your Documents\OnlyT folder.
