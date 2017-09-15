@@ -27,3 +27,15 @@ This section describes each of the settings in detail.
 **Bell, Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
 
 **Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
+
+# Operation
+
+Start and stop the timer using the button on the main window. When the timer is running, you cannot modify the duration of items, navigate to the settings page, etc. The time counts down in seconds from the initial duration. If the bell is enabled for a talk, a bell icon is displayed top left of the timer amd a bell sounds automatically at the end of the talk's duration. You can click the bell icon to toggle it on or off.
+
+Click the Settings button on the main page to display the Settings page. In the Settings page click the Back button to return to the main page. Settings are saved automatically.
+
+If a talk's duration is editable, use the Increment and Decrement buttons to modify the duration in increments of 1 minute.
+
+When you stop a timer, OnlyT automatically advances to the next talk ready for you to start timing again.
+
+
