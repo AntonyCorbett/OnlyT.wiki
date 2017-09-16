@@ -18,6 +18,8 @@ This section describes each of the settings in detail.
 
 **Mode** - Choose an Operating mode (Manual, File-based or Automatic). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using the "increment" and "decrement" buttons in the main window). In Automatic mode (the default), OnlyT chooses meeting items based on current date. In File-based mode you can specify an xml file named "talk_schedule.xml" containing the meeting items and store it in your "Documents\OnlyT" folder. A sample xml file is contained in the root of the OnlyT installation folder; you should modify it to suit your needs and copy it to your "Documents\OnlyT" folder. File-based mode is for advanced users.
 
+**Digital clock format** - Specify the format of the digital clock in the timer window. OnlyT automatically detects your regional setting at start up but you can override it here.
+
 **Automatic mode, Meeting** - When in automatic mode, OnlyT automatically selects either the midweek or weekend meeting based on the current date. However, you are free to manually choose the meeting from this dropdown list.
 
 **Automatic mode, Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly.
@@ -34,7 +36,7 @@ Start and stop the timer using the button on the main window. When the timer is 
 
 Click the Settings button on the main page to display the Settings page. In the Settings page click the Back button to return to the main page. Settings are saved automatically.
 
-If a talk's duration is editable, use the Increment and Decrement buttons to modify the duration in increments of 1 minute.
+If a talk's duration is editable, use the Increment and Decrement buttons to modify the duration in increments of 1 minute. Use Ctrl-click to adjust the timer in 15 second increments, or Shift-click for 5 minute increments.
 
 When you stop a timer, OnlyT automatically advances to the next talk ready for you to start timing again.
 
