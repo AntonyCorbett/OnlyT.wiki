@@ -40,4 +40,7 @@ If a talk's duration is editable, use the Increment and Decrement buttons to mod
 
 When you stop a timer, OnlyT automatically advances to the next talk ready for you to start timing again.
 
+Note that you can't close the application when a timer is active; you must stop the timer first.
+
+Note that the green sector displayed on the analogue clock during timing represents the duration of the current talk. For the sake of clarity, when a talk is over 60 minutes in length, the clock only displays the sector during the final 60 minutes of the talk.
 
