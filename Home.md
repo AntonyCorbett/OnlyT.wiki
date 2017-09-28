@@ -22,7 +22,7 @@ This section describes each of the settings in detail.
 
 **Automatic mode, Meeting** - When in automatic mode, OnlyT automatically selects either the midweek or weekend meeting based on the current date. However, you are free to manually choose the meeting from this dropdown list.
 
-**Automatic mode, Midweek and Weekend adaptive modes** - adaptive mode is a way of automatically adjusting the times of talks as the meeting progresses. This works by analysing the _planned_ and _actual_ start times of the talks to determine whether subsequent items should be reduced in length (_One-way_ and _Two-way modes_) or extended (_Two-way_ mode only). As part of the heuristic, Only-T deduces the start time of the meeting based on the start of the first timer ('snapping' to the nearest quarter of an hour). Note that some items durations are never adapted - it depends on the meeting format.
+**Automatic mode, Midweek and Weekend adaptive modes** - adaptive mode is a way of automatically adjusting the times of talks as the meeting progresses. This works by analysing the _planned_ and _actual_ start times of the talks to determine whether subsequent items should be reduced in length (_One-way_ and _Two-way modes_) or extended (_Two-way_ mode only). As part of the heuristic, Only-T deduces the start time of the meeting based on the start of the first timer ('snapping' to the nearest quarter of an hour). Note that some item durations are never adapted - it depends on the meeting format.
 
 **Automatic mode, Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly.
 
