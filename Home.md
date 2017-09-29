@@ -30,6 +30,8 @@ This section describes each of the settings in detail.
 
 **Bell, Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
 
+**Timer window, Analogue clock width** - Use the slider to adjust the width of the analogue clock panel.
+
 **Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
 
 # Operation
