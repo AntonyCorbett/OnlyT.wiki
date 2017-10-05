@@ -30,9 +30,11 @@ This section describes each of the settings in detail.
 
 **Bell, Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
 
-**Timer window, Full-screen clock mode** - Select the elements you want to display on the timer window when it is shoing the time of day in full-screen mode.
+**Timer window, Full-screen clock mode** - Select the elements you want to display on the timer window when it is showing the time of day in full-screen mode.
 
 **Timer window, Split-screen width** - Use the slider to adjust the width of the clock panel in timer mode.
+
+**Timer window, Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
 
 **Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
 
