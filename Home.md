@@ -32,9 +32,13 @@ This section describes each of the settings in detail.
 
 **Timer window, Full-screen clock mode** - Select the elements you want to display on the timer window when it is showing the time of day in full-screen mode.
 
-**Timer window, Split-screen width** - Use the slider to adjust the width of the clock panel in timer mode.
+**Timer window, Split-screen width** - Use the slider to adjust the width of the clock panel in timer mode. Note that if you set the clock panel to 100% width then the timer is never displayed on the Timer window (you can use this feature to display a standard wall clock).
 
 **Timer window, Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
+
+**Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used).
+
+**Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
 
 **Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
 
