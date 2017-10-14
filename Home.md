@@ -14,9 +14,9 @@ Optionally select a Timer window in the Settings page - this is used to project 
 
 This section describes each of the settings in detail.
 
-**Monitor** - OnlyT lists all of the display devices attached to your PC. Select one so that the timer window is visible to the speaker.
+**Monitor** - OnlyT lists all of the display devices attached to your PC. Select one so that the timer window is visible to the speaker. Leave empty if not required.
 
-**Mode** - Choose an Operating mode (Manual, File-based or Automatic). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using the "increment" and "decrement" buttons in the main window). In Automatic mode (the default), OnlyT chooses meeting items based on current date. In File-based mode you can specify an xml file named "talk_schedule.xml" containing the meeting items and store it in your "Documents\OnlyT" folder. A sample xml file is contained in the root of the OnlyT installation folder; you should modify it to suit your needs and copy it to your "Documents\OnlyT" folder. File-based mode is for advanced users.
+**Mode** - Choose an Operating mode (Manual, File-based or Automatic). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using the "increment" and "decrement" buttons in the main window). In Automatic mode (the default), OnlyT chooses meeting items based on current date. Note that automatic mode requires an internet connection. In File-based mode you can specify an xml file named "talk_schedule.xml" containing the meeting items and store it in your "Documents\OnlyT" folder. A sample xml file is contained in the root of the OnlyT installation folder; you should modify it to suit your needs and copy it to your "Documents\OnlyT" folder. File-based mode is for advanced users.
 
 **Digital clock format** - Specify the format of the digital clock in the timer window. OnlyT automatically detects your regional setting at start up but you can override it here.
 
@@ -24,7 +24,7 @@ This section describes each of the settings in detail.
 
 **Automatic mode, Midweek and Weekend adaptive modes** - adaptive mode is a way of automatically adjusting the times of talks as the meeting progresses. This works by analysing the _planned_ and _actual_ start times of the talks to determine whether subsequent items should be reduced in length (_One-way_ and _Two-way modes_) or extended (_Two-way_ mode only). As part of the heuristic, Only-T deduces the start time of the meeting based on the start of the first timer ('snapping' to the nearest quarter of an hour). Note that some item durations are never adapted - it depends on the meeting format.
 
-**Automatic mode, Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly.
+**Automatic mode, Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly. Note that this settings isn't automatically saved between sessions.
 
 **Bell, Enabled** - Check this box to enable the automatic timer bell.
 
@@ -36,9 +36,15 @@ This section describes each of the settings in detail.
 
 **Timer window, Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
 
-**Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used).
+**Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used). Note that the timer on the web clock always counts down regardless of this setting.
 
 **Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
+
+**Web clock, port** - Select the port to listen on.
+
+** Web clock, Reserve port** - Click this button to reserve the port after you have selected it. An administrative role is needed and you will be prompted to elevate.
+
+** Web clock, Enabled** - Click to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
 
 **Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
 
