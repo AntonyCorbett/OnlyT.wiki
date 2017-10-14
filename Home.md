@@ -42,9 +42,9 @@ This section describes each of the settings in detail.
 
 **Web clock, port** - Select the port to listen on.
 
-** Web clock, Reserve port** - Click this button to reserve the port after you have selected it. An administrative role is needed and you will be prompted to elevate.
+**Web clock, Reserve port** - Click this button to reserve the port after you have selected it. An administrative role is needed and you will be prompted to elevate.
 
-** Web clock, Enabled** - Click to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
+**Web clock, Enabled** - Click to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
 
 **Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
 
