@@ -40,7 +40,7 @@ This section describes each of the settings in detail.
 
 **Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
 
-**Web clock, port** - Select the port to listen on.
+**Web clock, Port** - Select the port to listen on.
 
 **Web clock, Reserve port** - Click this button to reserve the port after you have selected it. An administrative role is needed and you will be prompted to elevate.
 
