@@ -36,17 +36,21 @@ This section describes each of the settings in detail.
 
 **Timer window, Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
 
-**Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used). Note that the timer on the web clock always counts down regardless of this setting.
+**Timer window, Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used). Note that the timer on the web clock always counts down regardless of this setting.
 
-**Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
+**Timer window, Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
+
+**Web clock, Enabled** - Click to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
 
 **Web clock, Port** - Select the port to listen on.
 
 **Web clock, Reserve port** - Click this button to reserve the port after you have selected it. An administrative role is needed and you will be prompted to elevate.
 
-**Web clock, Enabled** - Click to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
+The URL for the web clock is displayed along with a corresponding QR Code.
 
-**Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
+**Miscellaneous, Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
+
+**Miscellaneous, Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
 
 # Operation
 
