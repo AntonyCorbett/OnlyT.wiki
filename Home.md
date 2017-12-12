@@ -66,3 +66,6 @@ Note that you can't close the application when a timer is active; you must stop 
 
 Note that the green sector displayed on the analogue clock during timing represents the duration of the current talk. For the sake of clarity, when a talk is over 60 minutes in length, the clock only displays the sector during the final 60 minutes of the talk.
 
+# Log
+
+OnlyT maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the Documents\OnlyT\Logs folder.
