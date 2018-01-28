@@ -48,6 +48,10 @@ This section describes each of the settings in detail.
 
 The URL for the web clock is displayed along with a corresponding QR Code.
 
+**Meeting countdown, Enable meeting countdown** - Check this box to display a 5-minute countdown to teh start of your meeting.
+
+**Meeting countdown, Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
+
 **Miscellaneous, Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
 
 **Miscellaneous, Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
