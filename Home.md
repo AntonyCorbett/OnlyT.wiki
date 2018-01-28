@@ -48,7 +48,7 @@ This section describes each of the settings in detail.
 
 The URL for the web clock is displayed along with a corresponding QR Code.
 
-**Meeting countdown, Enable meeting countdown** - Check this box to display a 5-minute countdown to teh start of your meeting.
+**Meeting countdown, Enable meeting countdown** - Check this box to display a 5-minute countdown to the start of your meeting.
 
 **Meeting countdown, Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
 
