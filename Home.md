@@ -14,47 +14,59 @@ Optionally select a Timer window in the Settings page - this is used to project 
 
 This section describes each of the settings in detail.
 
-**Monitor** - OnlyT lists all of the display devices attached to your PC. Select one so that the timer window is visible to the speaker. Leave empty if not required.
+**Main => Monitor** - OnlyT lists all of the display devices attached to your PC. Select one so that the timer window is visible to the speaker. Set to "None" if not required.
 
-**Mode** - Choose an Operating mode (Manual, File-based or Automatic). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using the "increment" and "decrement" buttons in the main window). In Automatic mode (the default), OnlyT chooses meeting items based on current date. Note that automatic mode requires an internet connection. In File-based mode you can specify an xml file named "talk_schedule.xml" containing the meeting items and store it in your "Documents\OnlyT" folder. A sample xml file is contained in the root of the OnlyT installation folder; you should modify it to suit your needs and copy it to your "Documents\OnlyT" folder. File-based mode is for advanced users.
+**Main => Mode** - Choose an Operating mode (Manual, File-based or Automatic). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using the "increment" and "decrement" buttons in the main window). In Automatic mode (the default), OnlyT chooses meeting items based on current date. Note that automatic mode requires an internet connection. In File-based mode you can specify an xml file named "talk_schedule.xml" containing the meeting items and store it in your "Documents\OnlyT" folder. A sample xml file is contained in the root of the OnlyT installation folder; you should modify it to suit your needs and copy it to your "Documents\OnlyT" folder. File-based mode is for advanced users.
 
-**Digital clock format** - Specify the format of the digital clock in the timer window. OnlyT automatically detects your regional setting at start up but you can override it here. Note that if you choose to show "am/pm" designations, the seconds are _not_ shown (to improve legibility).
+**Main => Digital clock format** - Specify the format of the digital clock in the timer window. OnlyT automatically detects your regional setting at start up but you can override it here. Note that if you choose to show "am/pm" designations, the seconds are _not_ shown (to improve legibility).
 
-**Automatic mode, Meeting** - When in automatic mode, OnlyT automatically selects either the midweek or weekend meeting based on the current date. However, you are free to manually choose the meeting from this dropdown list.
+**Automatic mode => Meeting** - When in automatic mode, OnlyT automatically selects either the midweek or weekend meeting based on the current date. However, you are free to manually choose the meeting from this dropdown list. If you manually change the setting, the chosen meeting ("midweek" or "weekend") remains selected until OnlyT is closed.
 
-**Automatic mode, Midweek and Weekend adaptive modes** - adaptive mode is a way of automatically adjusting the times of talks as the meeting progresses. This works by analysing the _planned_ and _actual_ start times of the talks to determine whether subsequent items should be reduced in length (_One-way_ and _Two-way modes_) or extended (_Two-way_ mode only). As part of the heuristic, Only-T deduces the start time of the meeting based on the start of the first timer ('snapping' to the nearest quarter of an hour). Note that some item durations are never adapted - it depends on the meeting format.
+**Automatic mode => Midweek and Weekend adaptive modes** - adaptive mode is a way of automatically adjusting the times of talks as the meeting progresses. This works by analysing the _planned_ and _actual_ start times of the talks to determine whether subsequent items should be reduced in length (_One-way_ and _Two-way modes_) or extended (_Two-way_ mode only). As part of the heuristic, Only-T deduces the start time of the meeting based on the start of the first timer ('snapping' to the nearest quarter of an hour). Note that some item durations are never adapted - it depends on the meeting format.
 
-**Automatic mode, Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly. Note that this settings isn't automatically saved between sessions.
+**Automatic mode => Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly. Note that this settings isn't automatically saved between sessions.
 
-**Bell, Enabled** - Check this box to enable the automatic timer bell.
+**Bell => Enabled** - Check this box to enable the automatic timer bell.
 
-**Bell, Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
+**Bell => Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
 
-**Timer window, Full-screen clock mode** - Select the elements you want to display on the timer window when it is showing the time of day in full-screen mode.
+**Timer window => Full-screen clock mode** - Select the elements you want to display on the timer window when it is showing the time of day in full-screen mode.
 
-**Timer window, Split-screen width** - Use the slider to adjust the width of the clock panel in timer mode. Note that if you set the clock panel to 100% width then the timer is never displayed on the Timer window (you can use this feature to display a standard wall clock).
+**Timer window => Split-screen width** - Use the slider to adjust the width of the clock panel in timer mode. Note that if you set the clock panel to 100% width then the timer is never displayed on the Timer window (you can use this feature to display a standard wall clock).
 
-**Timer window, Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
+**Timer window => Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
 
-**Timer window, Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used). Note that the timer on the web clock always counts down regardless of this setting.
+**Timer window => Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used). Note that the timer on the web clock always counts down regardless of this setting.
 
-**Timer window, Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
+**Timer window => Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
 
-**Web clock, Enabled** - Click to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
+**Timer window => Show mouse pointer** - Check to show the mouse pointer when the mouse is over the timer window. Default is off.
 
-**Web clock, Port** - Select the port to listen on.
+**Remote access**
 
-**Web clock, Reserve port** - Click this button to reserve the port after you have selected it. An administrative role is needed and you will be prompted to elevate.
+OnlyT has a built-in web server to provide a clock in a web browser (typically on a remote device), and also to allow mobile apps to control the timer functions.
+
+**Remote access => Port** - Select the port that the OnlyT web server listens on.
+
+**Remote access => Reserve port** - Click this button to reserve the port after you have selected it. An administrative role is needed and you will be prompted to elevate.
+
+**Web clock => Enabled** - Check to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
+
+**Programming API => Enabled** - Check to enable the use of the API to control OnlyT functions (e.g. start and stop the timer).
+
+**Programming API => Throttled** - Check to throttle API requests when they become too many. Default is on.
+
+**Programming API => Code** - Enter a code that must be supplied by API clients (optional).
 
 The URL for the web clock is displayed along with a corresponding QR Code.
 
-**Meeting countdown, Enable meeting countdown** - Check this box to display a 5-minute countdown to the start of your meeting.
+**Meeting countdown => Enable meeting countdown** - Check this box to display a 5-minute countdown to the start of your meeting.
 
-**Meeting countdown, Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
+**Meeting countdown => Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
 
-**Miscellaneous, Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
+**Miscellaneous => Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
 
-**Miscellaneous, Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
+**Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
 
 # Operation
 
