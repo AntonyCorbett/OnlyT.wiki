@@ -1,4 +1,4 @@
-This page provides brief instructions on using the OnlyT meeting timer software. It runs on Windows 10 and requires .NET framework 4.6.1
+This page provides brief instructions on using the OnlyT meeting timer software. It runs on Windows 10 and requires .NET framework 4.7
 
 # Installation
 
