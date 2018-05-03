@@ -12,7 +12,7 @@ Optionally select a Timer window in the Settings page - this is used to project 
 
 ## In Detail
 
-This section describes each of the settings in detail.
+This section describes each of the settings in detail. Note that I try to keep the documentation up-to-date and it may at times refer to functions or settings that are only available in a pre-release version of the software.
 
 **Main => Monitor** - OnlyT lists all of the display devices attached to your PC. Select one so that the timer window is visible to the speaker. Set to "None" if not required.
 
