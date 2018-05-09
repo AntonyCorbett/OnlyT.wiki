@@ -8,7 +8,9 @@ OnlyT contains a built-in web server and offers a simple web API that allows cli
 
 The base URI is as follows:
 
-`http://[IP address]:8096/api/v1`
+```
+http://[IP address]:8096/api/v1
+```
 
 Please replace "IP address" with the name or IP address of the PC on which OnlyT is running. You must be able to connect to the machine from your client device, e.g. over a WiFi network. If you use an IP address you should ensure that it is a static address on the network (i.e. not subject to change over time).
 
@@ -18,11 +20,13 @@ Note that the port - which defaults to 8096 - is configurable in the OnlyT Setti
 
 You can retrieve the lowest and highest API versions supported by an OnlyT installation by issuing a GET request at the following address:
 
-`http://[IP address]:8096/api/`
+```
+http://[IP address]:8096/api/
+```
 
 OnlyT responds with JSON structure in the following format:
 
-```
+```json
 {
   "lowVersion":[lowest version],
   "highVersion":[highest version]
@@ -38,7 +42,9 @@ You must enable the OnlyT web API (in the Settings page, Programming API section
 
 The "Web clock" section in the Settings page is used to control a web page served by OnlyT. This can be useful to test connectivity between your mobile device and the OnlyT application. Enable the setting, open a web browser on your client device and navigate to the following clock URI:
 
+```
 http://[IP address]:8096/index
+```
 
 The web browser should display the time of day. If you then start a timer in OnlyT, the browser should display the timer countdown value.
 
@@ -52,17 +58,23 @@ Please remember that unless communication between your clients and OnlyT is secu
 
 If you decide to use a security code, when constructing client-side requests you must either add a header with the key "ApiCode" or pass a query string field named "ApiCode". The value should be as specified above in the OnlyT Settings page. See below for an example of the header:
 
-`GET /api HTTP/1.1`
-`Host: localhost:8096`
-`ApiCode: 8273`
-`Content-Type: application/json`
+```
+GET /api HTTP/1.1
+Host: localhost:8096
+ApiCode: 8273
+Content-Type: application/json
+```
 
 Passing the remote access code by the query string is illustrated below:
 
-`http://[IP address]:8096/api/v1/timers?ApiCode=8273`
+```
+http://[IP address]:8096/api/v1/timers?ApiCode=8273
+```
 
 The following API calls do _not_ require the code:
 
-`http://[IP address]:8096/api/`
-`http://[IP address]:8096/api/v1/system`
+```
+http://[IP address]:8096/api/
+http://[IP address]:8096/api/v1/system
+```
 
