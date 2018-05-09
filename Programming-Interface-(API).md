@@ -18,14 +18,16 @@ Note that the port - which defaults to 8096 - is configurable in the OnlyT Setti
 
 You can retrieve the lowest and highest API versions supported by an OnlyT installation by issuing a GET request at the following address:
 
-http://[IP address]:8096/api/
+`http://[IP address]:8096/api/`
 
 OnlyT responds with JSON structure in the following format:
 
-`{
+~~~~
+{
   "lowVersion":[lowest version],
   "highVersion":[highest version]
-}`
+}
+~~~~
 
 The elements are described below
 
