@@ -209,7 +209,7 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 * completedTimeSecs - the actual duration taken (only available after a timer is stopped).
 * countUp - a Boolean value indicating whether the timer uses count up (true) or count down (false).
 
-**Getting an Individual Timer**
+### Getting an Individual Timer
 
 A GET request sent to the following URL retrieves information about the specified talk timer:
 
@@ -219,12 +219,13 @@ http://[IP address]:8096/api/v1/timers/[talk id]
 
 The json response is similar to that described above, excpet that the timerInfo collection contains a single object.
 
-**Starting a Timer**
+### Starting a Timer
 
+todo (use http POST)
 
+### Stopping a Timer
 
-**Stopping a Timer**
-
+todo (use http DELETE)
 
 ## Error Handling
 
