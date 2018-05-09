@@ -282,10 +282,11 @@ The following error codes are used (returned in the JSON error object described 
 
 |  Code  |  Message and Description  |  Http Status Code  |
 |  ----  |  -----------------------  |  ----------------  |
-|  0     | "Success"                 |  200 (ok)          |
-1128	“Song control does not exist” – you have specified a song control index that doesn’t exist. For example, http://soundbox_machine:8095/api/v7/songs/3	404 (not found)
-1129	“Timer does not exist” – you have specified a timer index that doesn’t exist. For example, http://soundbox_machine:8095/api/v7/timers/100	404 (not found)
-1130	“Malformed URI” – you have specified a URI with too many segments. For example http://soundbox_machine:8095/api/v7/timers/1/foo	400 (bad request)
+|  0     |  "Success"                |  200 (ok)          |
+|  1129  |  "Timer does not exist" – you have specified a timer index that doesn’t exist. For example, http://[IP address]:8096/api/v1/timers/123456789 | 404 (not found)  | 
+|  1130  |  "Malformed URI" – you have specified a URI with too many segments. For example http://[IP addresss]:8096/api/v1/timers/1000/foo  |  400 (bad request)  |
+
+
 1131	“Malformed URI” – you have specified a URI with too few segments. For example http://soundbox_machine:8095/api/v7/	400 (bad request)
 1132	“Could not identify timer” – it wasn’t possible to identify a timer value in the URI. For example http://soundbox_machine:8095/api/v7/timers/abc	400 (bad request)
 1133	“Could not identify song control” – it wasn’t possible to identify a song control value in the URI. For example http://soundbox_machine:8095/api/v7/songs/abc	400 (bad request)
