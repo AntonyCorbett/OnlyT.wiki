@@ -26,7 +26,7 @@ http://[IP address]:8096/api/
 
 OnlyT responds with JSON structure in the following format:
 
-```json
+```
 {
   "lowVersion":[lowest version],
   "highVersion":[highest version]
@@ -78,3 +78,50 @@ http://[IP address]:8096/api/
 http://[IP address]:8096/api/v1/system
 ```
 
+## System
+
+The system API provides access to some basic OnlyT information and has the following URI:
+
+```
+http://[IP address]:8096/api/v1/system
+```
+
+There is no need to provide a security code in your request. A GET request sent to the above address returns a single object in the following JSON format:
+
+```
+{
+    "machineName": "[name of the PC]",
+    "accountName": "[name of the windows account]",
+    "onlyTVersion": "[OnlyT version number]",
+    "apiVersion": {
+        "lowVersion": [lowest API version supported],
+        "highVersion": [highest API version supported]
+    },
+    "culture": {
+        "name": "[culture name]",
+        "isoCode2": "[ISO 2-character language code]",
+        "isoCode3": "[ISO 3-character language code]"
+    },
+    "workingSet": [working set memory in bytes],
+    "sessionId": "[OnlyT session Id string]",
+    "apiEnabled": [true/false],
+    "apiThrottled": [true/false],
+    "apiCodeRequired": [true/false]
+}
+```
+
+The elements are described below:
+
+machineName – NetBIOS name of the machine on which OnlyT is running
+accountName – current logged on user account name
+onlyTVersion – OnlyT version, e.g. "1.1.0.3"
+apiVersion.lowVersion – lowest supported API version
+apiVersion.highVersion – highest supported API version
+culture.name – name of the current culture, e.g. "en-GB"
+culture.isoCode2 – ISO 2 character language code
+culture.isoCode3 – ISO 3 character language code
+workingSet – the amount of physical memory mapped to the process context (in bytes)
+sessionId – a unique identifier that corresponds to an instance of OnlyT. You can use this to determine whether OnlyT has been closed and re-opened since your last request
+apiEnabled – a Boolean value indicating whether the timer can be controlled via the API
+apiThrottled - a Boolean value indicating whether the API is throttled to guard against spamming (accidental or otherwise)
+apiCodeRequired – a Boolean value indicating whether use of the API requires a code.
