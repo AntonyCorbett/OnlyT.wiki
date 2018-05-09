@@ -22,12 +22,12 @@ You can retrieve the lowest and highest API versions supported by an OnlyT insta
 
 OnlyT responds with JSON structure in the following format:
 
-~~~~
+```
 {
   "lowVersion":[lowest version],
   "highVersion":[highest version]
 }
-~~~~
+```
 
 The elements are described below
 
