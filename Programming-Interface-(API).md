@@ -131,7 +131,7 @@ The elements are described below:
 You can get the current OnlyT date/time using this URI:
 
 ```
-http://soundbox_machine:8095/api/v7/datetime
+http://[IP address]:8096/api/v7/datetime
 ```
 
 A sample JSON response is shown below:
@@ -217,11 +217,31 @@ A GET request sent to the following URL retrieves information about the specifie
 http://[IP address]:8096/api/v1/timers/[talk id]
 ```
 
-The json response is similar to that described above, excpet that the timerInfo collection contains a single object.
+The json response is similar to that described above, except that the timerInfo collection contains a single object.
 
 ### Starting a Timer
 
-todo (use http POST)
+A POST request to the following URL starts a timer:
+
+```
+http://[IP address]:8096/api/v1/timers/[talk id]
+```
+
+OnlyT returns the following JSON response:
+
+```
+{
+    "talkId": [the talk id],
+    "command": [1 = start, 2 = stop],
+    "success": [true/false],
+    "currentStatus": {
+        "talkId": 1001,
+        "targetSeconds": 600,
+        "isRunning": true,
+        "timeElapsed": "00:00:00"
+    }
+}
+```
 
 ### Stopping a Timer
 
