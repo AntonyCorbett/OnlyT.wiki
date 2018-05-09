@@ -21,7 +21,7 @@ Note that the port - which defaults to 8096 - is configurable in the OnlyT Setti
 You can retrieve the lowest and highest API versions supported by an OnlyT installation by issuing a GET request at the following address:
 
 ```
-http://[IP address]:8096/api/
+api/
 ```
 
 OnlyT responds with JSON structure in the following format:
@@ -68,14 +68,14 @@ Content-Type: application/json
 Passing the remote access code by the query string is illustrated below:
 
 ```
-http://[IP address]:8096/api/v1/timers?ApiCode=8273
+api/v1/timers?ApiCode=8273
 ```
 
 The following API calls do _not_ require the code:
 
 ```
-http://[IP address]:8096/api/
-http://[IP address]:8096/api/v1/system
+api/
+api/v1/system
 ```
 
 ## System
@@ -83,7 +83,7 @@ http://[IP address]:8096/api/v1/system
 The system API provides access to some basic OnlyT information and has the following URI:
 
 ```
-http://[IP address]:8096/api/v1/system
+api/v1/system
 ```
 
 There is no need to provide a security code in your request. A GET request sent to the above address returns a single object in the following JSON format:
@@ -131,7 +131,7 @@ The elements are described below:
 You can get the current OnlyT date/time using this URI:
 
 ```
-http://[IP address]:8096/api/v7/datetime
+api/v1/datetime
 ```
 
 A sample JSON response is shown below:
@@ -154,7 +154,7 @@ The fields are self-explanatory. If you want to display the “current time” i
 The timers API has the following base URI:
 
 ```
-http://[IP address]:8096/api/v1/timers
+api/v1/timers
 ```
 
 ### Getting the Timer Collection
@@ -214,7 +214,7 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 A GET request sent to the following URL retrieves information about the specified talk timer:
 
 ```
-http://[IP address]:8096/api/v1/timers/[talk id]
+api/v1/timers/[talk id]
 ```
 
 The json response is similar to that described above, except that the timerInfo collection contains a single object.
@@ -224,7 +224,7 @@ The json response is similar to that described above, except that the timerInfo 
 A POST request to the following URL starts a timer:
 
 ```
-http://[IP address]:8096/api/v1/timers/[talk id]
+api/v1/timers/[talk id]
 ```
 
 OnlyT returns the following JSON response:
@@ -255,7 +255,7 @@ If `success` is `true`, the timer was successfully started and `currentStatus` r
 A DELETE request to the following URL stops a timer:
 
 ```
-http://[IP address]:8096/api/v1/timers/[talk id]
+api/v1/timers/[talk id]
 ```
 
 For details of the OnlyT response please see above under "Starting a Timer".
@@ -263,7 +263,7 @@ For details of the OnlyT response please see above under "Starting a Timer".
 ## Error Handling
 
 Standard http error codes are used where possible. A successful request meets with a response having an "ok" status code (200), but suppose you attempt to GET a talk timer that doesn't exist, e.g. by using the following address:
-http://[IP address]:8096/api/v1/timers/1234567890
+`http://[IP address]:8096/api/v1/timers/1234567890`
 
 In this case the OnlyT API returns an http error code 404 ("not found").
 
@@ -283,10 +283,10 @@ The following error codes are used (returned in the JSON error object described 
 |  Code  |  Message and Description  |  Http Status Code  |
 |  ----  |  -----------------------  |  ----------------  |
 |  0     |  "Success"                |  200 (ok)          |
-|  1129  |  "Timer does not exist" – you have specified a timer index that doesn’t exist. For example, http://[IP address]:8096/api/v1/timers/123456789 | 404 (not found)  | 
-|  1130  |  "Malformed URI" – you have specified a URI with too many segments. For example http://[IP addresss]:8096/api/v1/timers/1000/foo  |  400 (bad request)  |
-|  1131  |  "Malformed URI" – you have specified a URI with too few segments. For example http://[IP address]:8096/api/v1/  |  400 (bad request)  |
-|  1134  |  "Malformed URI" – you have specified a prefix that OnlyT cannot handle. For example http://[IP address]:8096/api/v1/foobar/1  |  400 (bad request)  |
+|  1129  |  "Timer does not exist" – you have specified a timer index that doesn’t exist. For example, `api/v1/timers/123456789` | 404 (not found)  | 
+|  1130  |  "Malformed URI" – you have specified a URI with too many segments. For example `api/v1/timers/1000/foo`  |  400 (bad request)  |
+|  1131  |  "Malformed URI" – you have specified a URI with too few segments. For example `api/v1/`  |  400 (bad request)  |
+|  1134  |  "Malformed URI" – you have specified a prefix that OnlyT cannot handle. For example `api/v1/foobar/1`  |  400 (bad request)  |
 |  1135  |  "Wrong http method used" – you have used an http method that is not supported by the target resource. For example you cannot issue a POST request to the root of the timers resource  |  405 (method not allowed)  |
 |  1138  |  "API version not supported" – you are trying to use an API version that is not supported by this version of OnlyT  |  400 (bad request)  |
 |  1139  |  "Not available in selected API version" – you are trying to use part of the API that is not available in the API version that you specified in the URI  |  400 (bad request)  |
