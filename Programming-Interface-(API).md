@@ -33,3 +33,34 @@ The elements are described below
 * highVersion – this is the highest supported API version.
 
 You must enable the OnlyT web API (in the Settings page, Programming API section).
+
+The "Web clock" section in the Settings page is used to control a web page served by OnlyT. This can be useful to test connectivity between your mobile device and the OnlyT application. Enable the setting, open a web browser on your client device and navigate to the following clock URI:
+
+http://[IP address]:8096/index
+
+The web browser should display the time of day. If you then start a timer in OnlyT, the browser should display the timer countdown value.
+
+## Security
+
+OnlyT implements an optional security scheme which, when enabled, requires a code to be passed as a request header or as a query string field. To enable this feature, you must specify a code in the Settings page, Programming API, Code field.
+
+The value can be anything you like and is not restricted to digits. However, if it needs to be entered on a mobile device then you may want to keep it short and use digits.
+
+Please remember that unless communication between your clients and OnlyT is secured using SSL (https) then traffic will be in plain text and the remote access code will be available to a snooper.
+
+If you decide to use a security code, when constructing client-side requests you must either add a header with the key "ApiCode" or pass a query string field named "ApiCode". The value should be as specified above in the OnlyT Settings page. See below for an example of the header:
+
+`GET /api HTTP/1.1`
+`Host: localhost:8096`
+`ApiCode: 8273`
+`Content-Type: application/json`
+
+Passing the remote access code by the query string is illustrated below:
+
+`http://[IP address]:8096/api/v1/timers?ApiCode=8273`
+
+The following API calls do _not_ require the code:
+
+`http://[IP address]:8096/api/`
+`http://[IP address]:8096/api/v1/system`
+
