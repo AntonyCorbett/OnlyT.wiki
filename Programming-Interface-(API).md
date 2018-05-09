@@ -147,7 +147,7 @@ A sample JSON response is shown below:
 }
 ```
 
-The fields are self-explanatory. If you want to display the “current time” in your client application, then it may be best to read the OnlyT local time at application startup and then store the difference between that and your device’s local time - thus allowing you to display the OnlyT time whenever needed. Note that the latency of your network will affect the accuracy of the response value.
+The fields are self-explanatory. If you want to display the “current time” in your client application, then it may be best to read the OnlyT local time at application startup and then store the difference between that and your device's local time - thus allowing you to display the OnlyT time whenever needed. Note that the latency of your network will affect the accuracy of the response value.
 
 ## Timers
 
@@ -262,7 +262,61 @@ For details of the OnlyT response please see above under "Starting a Timer".
 
 ## Error Handling
 
-todo
+Standard http error codes are used where possible. A successful request meets with a response having an "ok" status code (200), but suppose you attempt to GET a talk timer that doesn't exist, e.g. by using the following address:
+http://[IP address]:8096/api/v1/timers/1234567890
+
+In this case the OnlyT API returns an http error code 404 ("not found").
+
+The OnlyT API also returns a JSON error object in the following format if more information is available:
+
+```
+{
+  "errorCode":[An internal error code],
+  "errorMessage":"[Description of the error]",
+}
+```
+
+**Error Code List**
+
+The following error codes are used (returned in the JSON error object described above):
+
+|  Code  |  Message and Description  |  Http Status Code  |
+|  ----  |  -----------------------  |  ----------------  |
+|  0     | "Success"                 |  200 (ok)          |
+1128	“Song control does not exist” – you have specified a song control index that doesn’t exist. For example, http://soundbox_machine:8095/api/v7/songs/3	404 (not found)
+1129	“Timer does not exist” – you have specified a timer index that doesn’t exist. For example, http://soundbox_machine:8095/api/v7/timers/100	404 (not found)
+1130	“Malformed URI” – you have specified a URI with too many segments. For example http://soundbox_machine:8095/api/v7/timers/1/foo	400 (bad request)
+1131	“Malformed URI” – you have specified a URI with too few segments. For example http://soundbox_machine:8095/api/v7/	400 (bad request)
+1132	“Could not identify timer” – it wasn’t possible to identify a timer value in the URI. For example http://soundbox_machine:8095/api/v7/timers/abc	400 (bad request)
+1133	“Could not identify song control” – it wasn’t possible to identify a song control value in the URI. For example http://soundbox_machine:8095/api/v7/songs/abc	400 (bad request)
+1134	“Malformed URI” – you have specified a prefix that SoundBox cannot handle. For example http://soundbox_machine:8095/api/v7/foobar/1	400 (bad request)
+1135	“Wrong http method used” – you have used an http method that is not supported by the target resource. For example you can issue a POST request to the root of the timers resource	405 (method not allowed)
+1136	“Could not play/stop song” – you have successfully issued a request to toggle the status of a song but SoundBox cannot fulfil the request (e.g. because another song is playing)	409 (conflict)
+1137	“Could not transition timer” – you have successfully issued a request to transition a timer but SoundBox cannot fulfil the request (e.g. because another timer is running)	409 (conflict)
+1138	“API version not supported” – you are trying to use an API version that is not supported by this version of SoundBox	400 (bad request)
+1139	“Not available in selected API version” – you are trying to use part of the API that is not available in the API version that you specified in the URI	400 (bad request)
+1140	“Invalid API code” – you have not specified a valid remote access code in the header of your request	401 (unauthorised)
+1141	“No media target display” – the media target display is not set	409 (conflict)
+1142	“Invalid media command” – the specified action is unknown or not applicable in the current context	409 (conflict)
+1143	“Media not found” – the media item was not found	404 (not found)
+1144	“Unknown media tab name” – the specified media tab name is unknown	400 (bad request)
+1145	“Bad media thumbnail key”	404 (not found)
+1146	“Slideshow end” – reached the end of the slideshow	404 (not found)
+1147	“Media busy” – another media item is already playing	409 (conflict)
+1148	“Not a slideshow” – the request is only valid for slideshow items	400 (bad request)
+1149	“Already playing” – you tried to play an item that is already playing	409 (conflict)
+1150	“Already stopped” – you tried to stop a media item that was not playing	409 (conflict)
+1151	“API is not enabled” – the relevant API is not enabled	401 (unauthorised)
+1152	“Could not set song number” – it was not possible to set the song number (perhaps it is already playing or the number is not a valid song number)	409 (conflict)
+1153	“Could not identify song number” – the song number specified in the URI is not a number	400 (bad request)
+1154	“Invalid background music command” – the background music command is unknown or not applicable in the current context	409 (conflict)
+1155	“Subscription address not found” – a bad address was specified in an event notification subscription request	400 (bad request)
+1156	“Subscription port not found” – a bad port number was specified in an event notification subscription request	400 (bad request)
+5128	“Unknown error” – any other errors	500 (internal server error)
+
+Note that all errors are logged in the Windows event log.
+
+
 
 ## Usage Tips
 
