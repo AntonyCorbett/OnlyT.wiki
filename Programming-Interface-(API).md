@@ -167,7 +167,7 @@ A GET request sent to the above URI returns the following JSON. It contains 2 ma
         "talkId": [Id of the 'current' talk],
         "targetSeconds": [nominal duration in seconds],
         "isRunning": [true/false],
-        "timeElapsed": "[time elapsed in the form 00:00:00]"
+        "timeElapsed": "[time elapsed in the form 00:00:00.000]"
     },
     "timerInfo": [
         {
@@ -195,7 +195,7 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 * talkId - the talk Id.
 * targetSeconds - the nominal duration of the talk in seconds.
 * isRunning - a Boolean value indicating whether the timer is currently running.
-* timeElapsed - the currently elapsed duration in teh form 00:00:00 (hours:minutes:seconds).
+* timeElapsed - the currently elapsed duration in the form 00:00:00.000 (hours:minutes:seconds.ms).
 
 **timerInfo**
 
@@ -208,6 +208,23 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 * usesBell - a Boolean value indicating whether a bell is to be used.
 * completedTimeSecs - the actual duration taken (only available after a timer is stopped).
 * countUp - a Boolean value indicating whether the timer uses count up (true) or count down (false).
+
+**Getting an Individual Timer**
+
+A GET request sent to the following URL retrieves information about the specified talk timer:
+
+```
+http://[IP address]:8096/api/v1/timers/[talk id]
+```
+
+The json response is similar to that described above, excpet that the timerInfo collection contains a single object.
+
+**Starting a Timer**
+
+
+
+**Stopping a Timer**
+
 
 ## Error Handling
 
