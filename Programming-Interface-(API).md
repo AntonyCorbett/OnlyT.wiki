@@ -157,7 +157,7 @@ The timers API has the following base URI:
 http://[IP address]:8096/api/v1/timers
 ```
 
-**Getting the Timer Collection**
+### Getting the Timer Collection
 
 A GET request sent to the above URI returns the following JSON. It contains 2 main sections - "status" contains details of the current talk (the one that is selected in the OnlyT drop-down box); "timerInfo" contains a collection of timer objects, one for each of the talks in the current schedule:
 
