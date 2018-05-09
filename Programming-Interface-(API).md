@@ -235,17 +235,30 @@ OnlyT returns the following JSON response:
     "command": [1 = start, 2 = stop],
     "success": [true/false],
     "currentStatus": {
-        "talkId": 1001,
-        "targetSeconds": 600,
-        "isRunning": true,
-        "timeElapsed": "00:00:00"
+        "talkId": [id of the current talk],
+        "targetSeconds": [nominal duration of the current talk in seconds],
+        "isRunning": [true/false],
+        "timeElapsed": "[time elapsed in the form 00:00:00.000]"
     }
 }
 ```
 
+If `success` is `true`, the timer was successfully started and `currentStatus` refers to that of the timer just started. If `success` is `false` (e.g. if you tried to start a timer while another one was already running), the `currentStatus` provides details of the timer's current status.
+
+* talkId - the talk Id.
+* targetSeconds - the nominal duration of the talk in seconds.
+* isRunning - a Boolean value indicating whether the timer is currently running.
+* timeElapsed - the currently elapsed duration in the form 00:00:00.000 (hours:minutes:seconds.ms).
+
 ### Stopping a Timer
 
-todo (use http DELETE)
+A DELETE request to the following URL stops a timer:
+
+```
+http://[IP address]:8096/api/v1/timers/[talk id]
+```
+
+For details of the OnlyT response please see above under "Starting a Timer".
 
 ## Error Handling
 
