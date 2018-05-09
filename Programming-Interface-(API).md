@@ -30,7 +30,6 @@ OnlyT responds with JSON structure in the following format:
 The elements are described below
 
 * lowVersion – this is the lowest supported API version. Of course, we will try to retain backwards compatibility with all API versions.
-
 * highVersion – this is the highest supported API version.
 
 You must enable the OnlyT web API (in the Settings page, Programming API section).
