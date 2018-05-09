@@ -8,7 +8,7 @@ OnlyT contains a built-in web server and offers a simple web API that allows cli
 
 The base URI is as follows:
 
-http://[IP address]:8096/api/v1
+`http://[IP address]:8096/api/v1`
 
 Please replace "IP address" with the name or IP address of the PC on which OnlyT is running. You must be able to connect to the machine from your client device, e.g. over a WiFi network. If you use an IP address you should ensure that it is a static address on the network (i.e. not subject to change over time).
 
@@ -22,10 +22,10 @@ http://[IP address]:8096/api/
 
 OnlyT responds with JSON structure in the following format:
 
-`{`
-  `"lowVersion":[lowest version],`
-  `"highVersion":[highest version]`
-`}`
+`{
+  "lowVersion":[lowest version],
+  "highVersion":[highest version]
+}`
 
 The elements are described below
 
