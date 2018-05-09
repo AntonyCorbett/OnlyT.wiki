@@ -112,16 +112,106 @@ There is no need to provide a security code in your request. A GET request sent 
 
 The elements are described below:
 
-machineName – NetBIOS name of the machine on which OnlyT is running
-accountName – current logged on user account name
-onlyTVersion – OnlyT version, e.g. "1.1.0.3"
-apiVersion.lowVersion – lowest supported API version
-apiVersion.highVersion – highest supported API version
-culture.name – name of the current culture, e.g. "en-GB"
-culture.isoCode2 – ISO 2 character language code
-culture.isoCode3 – ISO 3 character language code
-workingSet – the amount of physical memory mapped to the process context (in bytes)
-sessionId – a unique identifier that corresponds to an instance of OnlyT. You can use this to determine whether OnlyT has been closed and re-opened since your last request
-apiEnabled – a Boolean value indicating whether the timer can be controlled via the API
-apiThrottled - a Boolean value indicating whether the API is throttled to guard against spamming (accidental or otherwise)
-apiCodeRequired – a Boolean value indicating whether use of the API requires a code.
+* machineName – NetBIOS name of the machine on which OnlyT is running.
+* accountName – current logged on user account name.
+* onlyTVersion – OnlyT version, e.g. "1.1.0.3"
+* apiVersion.lowVersion – lowest supported API version.
+* apiVersion.highVersion – highest supported API version.
+* culture.name – name of the current culture, e.g. "en-GB".
+* culture.isoCode2 – ISO 2 character language code.
+* culture.isoCode3 – ISO 3 character language code.
+* workingSet – the amount of physical memory mapped to the process context (in bytes).
+* sessionId – a unique identifier that corresponds to an instance of OnlyT. You can use this to determine whether OnlyT has been closed and re-opened since your last request.
+* apiEnabled – a Boolean value indicating whether the timer can be controlled via the API.
+* apiThrottled - a Boolean value indicating whether the API is throttled to guard against spamming (accidental or otherwise).
+* apiCodeRequired – a Boolean value indicating whether use of the API requires a code.
+
+## Local Date and Time
+
+You can get the current OnlyT date/time using this URI:
+
+```
+http://soundbox_machine:8095/api/v7/datetime
+```
+
+A sample JSON response is shown below:
+
+```
+{
+  "year":2018,
+  "month":4,
+  "day":17,
+  "hour":15,
+  "min":11,
+  "second":51
+}
+```
+
+The fields are self-explanatory. If you want to display the “current time” in your client application, then it may be best to read the OnlyT local time at application startup and then store the difference between that and your device’s local time - thus allowing you to display the OnlyT time whenever needed. Note that the latency of your network will affect the accuracy of the response value.
+
+## Timers
+
+The timers API has the following base URI:
+
+```
+http://[IP address]:8096/api/v1/timers
+```
+
+**Getting the Timer Collection**
+
+A GET request sent to the above URI returns the following JSON. It contains 2 main sections - "status" contains details of the current talk (the one that is selected in the OnlyT drop-down box); "timerInfo" contains a collection of timer objects, one for each of the talks in the current schedule:
+
+```
+{
+    "status": {
+        "talkId": [Id of the 'current' talk],
+        "targetSeconds": [nominal duration in seconds],
+        "isRunning": [true/false],
+        "timeElapsed": "[time elapsed in the form 00:00:00]"
+    },
+    "timerInfo": [
+        {
+            "talkId": [Id of the talk],
+            "talkTitle": "[title of the talk]",
+            "originalDurationSecs": [nominal duration in seconds],
+            "modifiedDurationSecs": [manually modified duration in seconds],
+            "adaptedDurationSecs": [adapted duration in seconds],
+            "actualDurationSecs": [actual duration in seconds],
+            "usesBell": [true/false],
+            "completedTimeSecs": [time taken in seconds],
+            "countUp": [true/false]
+        },
+        ...
+    ]
+}
+
+The elements are described below:
+
+**status**
+
+Values refer to the currently selected talk timer (as it appears in the OnlyT drop-down box).
+
+* talkId - the talk Id.
+* targetSeconds - the nominal duration of the talk in seconds.
+* isRunning - a Boolean value indicating whether the timer is currently running.
+* timeElapsed - the currently elapsed duration in teh form 00:00:00 (hours:minutes:seconds).
+
+**timerInfo**
+
+talkId - the talk Id.
+talkTitle - the title of the talk (as it appears in the OnlyT drop-down).
+originalDurationSecs - the nominal duration of the talk in seconds.
+modifiedDurationSecs - the manually modified duration of the talk in seconds.
+adaptedDurationSecs - the adapted duration of the talk in seconds (only applicable if using adaptive timing).
+actualDurationSecs - the actual duration used when timing (will be the same as originalDurationSecs, modifiedDurationSecs or adaptedDurationSecs).
+usesBell - a Boolean value indicating whether a bell is to be used.
+completedTimeSecs - the actual duration taken (only available after a timer is stopped).
+countUp - a Boolean value indicating whether the timer uses count up (true) or count down (false).
+
+## Error Handling
+
+todo
+
+## Usage Tips
+
+Try to keep the number of network calls to a minimum. In particular, if you want to dynamically update a timer's value don't attempt to poll the OnlyT server every 100 ms; poll it once to get a timer's value then maintain the display using a client-based timer, perhaps polling again every 2 or 3 seconds just to check that the timer hasn't been stopped (e.g. by the OnlyT operator).
