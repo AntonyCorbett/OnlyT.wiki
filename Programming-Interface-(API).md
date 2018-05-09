@@ -184,6 +184,7 @@ A GET request sent to the above URI returns the following JSON. It contains 2 ma
         ...
     ]
 }
+```
 
 The elements are described below:
 
@@ -198,15 +199,15 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 
 **timerInfo**
 
-talkId - the talk Id.
-talkTitle - the title of the talk (as it appears in the OnlyT drop-down).
-originalDurationSecs - the nominal duration of the talk in seconds.
-modifiedDurationSecs - the manually modified duration of the talk in seconds.
-adaptedDurationSecs - the adapted duration of the talk in seconds (only applicable if using adaptive timing).
-actualDurationSecs - the actual duration used when timing (will be the same as originalDurationSecs, modifiedDurationSecs or adaptedDurationSecs).
-usesBell - a Boolean value indicating whether a bell is to be used.
-completedTimeSecs - the actual duration taken (only available after a timer is stopped).
-countUp - a Boolean value indicating whether the timer uses count up (true) or count down (false).
+* talkId - the talk Id.
+* talkTitle - the title of the talk (as it appears in the OnlyT drop-down).
+* originalDurationSecs - the nominal duration of the talk in seconds.
+* modifiedDurationSecs - the manually modified duration of the talk in seconds.
+* adaptedDurationSecs - the adapted duration of the talk in seconds (only applicable if using adaptive timing).
+* actualDurationSecs - the actual duration used when timing (will be the same as originalDurationSecs, modifiedDurationSecs or adaptedDurationSecs).
+* usesBell - a Boolean value indicating whether a bell is to be used.
+* completedTimeSecs - the actual duration taken (only available after a timer is stopped).
+* countUp - a Boolean value indicating whether the timer uses count up (true) or count down (false).
 
 ## Error Handling
 
