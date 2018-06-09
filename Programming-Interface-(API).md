@@ -203,7 +203,7 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 
 * talkId - the talk Id.
 * talkTitle - the title of the talk (as it appears in the OnlyT drop-down).
-* meetingSectionNameInternal - the name of the meeting section in which the talk is scheduled.
+* meetingSectionNameInternal - the name of the meeting section in which the talk is scheduled. The values do not change with different language versions of the application. In automatic mode, the values for the midweek meeting are are 'Treasures', 'Ministry' and 'Living'.
 * meetingSectionNameLocalised - localised version of above.
 * originalDurationSecs - the nominal duration of the talk in seconds.
 * modifiedDurationSecs - the manually modified duration of the talk in seconds.
