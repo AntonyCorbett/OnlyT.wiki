@@ -173,6 +173,8 @@ A GET request sent to the above URI returns the following JSON. It contains 2 ma
         {
             "talkId": [Id of the talk],
             "talkTitle": "[title of the talk]",
+            "meetingSectionNameInternal": "[name of the meeting section]",
+            "meetingSectionNameLocalised": "[localised name of the meeting section]",
             "originalDurationSecs": [nominal duration in seconds],
             "modifiedDurationSecs": [manually modified duration in seconds],
             "adaptedDurationSecs": [adapted duration in seconds],
@@ -201,6 +203,8 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 
 * talkId - the talk Id.
 * talkTitle - the title of the talk (as it appears in the OnlyT drop-down).
+* meetingSectionNameInternal - the name of the meeting section in which the talk is scheduled.
+* meetingSectionNameLocalised - localised version of above.
 * originalDurationSecs - the nominal duration of the talk in seconds.
 * modifiedDurationSecs - the manually modified duration of the talk in seconds.
 * adaptedDurationSecs - the adapted duration of the talk in seconds (only applicable if using adaptive timing).
