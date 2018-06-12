@@ -266,7 +266,7 @@ For details of the OnlyT response please see above under "Starting a Timer".
 
 ## Bell
 
-The timer bell API can be sounded by posting to the following URI:
+The timer bell can be sounded by posting to the following URI:
 
 ```
 api/v2/bell
