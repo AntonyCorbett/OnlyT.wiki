@@ -66,7 +66,7 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Miscellaneous => Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
 
-**Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows.
+**Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows. Note that if the media window is displayed, Only-T will automatically adopt an 'always on top' mode to prevent the application window getting stuck behind the media window.
 
 # Operation
 
