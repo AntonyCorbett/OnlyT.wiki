@@ -26,6 +26,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly. Note that this settings isn't automatically saved between sessions.
 
+**Automatic mode => Persist student time** - Check this box if you want to display a student's talk duration after the conclusion of the talk. This can be useful for the chairman.
+
 **Bell => Enabled** - Check this box to enable the automatic timer bell.
 
 **Bell => Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
@@ -41,6 +43,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 **Timer window => Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
 
 **Timer window => Show mouse pointer** - Check to show the mouse pointer when the mouse is over the timer window. Default is off.
+
+**Timer window => Persist talk duration** - Specify how long the final talk duration should be displayed after the conclusion of a talk (this can be useful for the chairman). This only applies to talks with the "persist" attribute such as student talks in Automatic mode.
 
 **Remote access**
 
