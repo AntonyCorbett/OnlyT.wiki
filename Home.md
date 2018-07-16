@@ -48,7 +48,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Remote access**
 
-OnlyT has a built-in web server to provide a clock in a web browser (typically on a remote device), and also to allow [[mobile apps|Programming-Interface-(API)]] to control the timer functions.
+OnlyT has a built-in web server to provide a clock in a web browser (typically on a remote device), and also to allow [[mobile apps|Programming-Interface-(API)]] to control the timer functions. At time of writing there is an iOS app available here [https://onlyt.app]
 
 **Remote access => Port** - Select the port that the OnlyT web server listens on.
 
@@ -56,7 +56,7 @@ OnlyT has a built-in web server to provide a clock in a web browser (typically o
 
 **Web clock => Enabled** - Check to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
 
-**Programming API => Enabled** - Check to enable the use of the API to control OnlyT functions (e.g. start and stop the timer).
+**Programming API => Enabled** - Check to enable the use of the API to control OnlyT functions (e.g. start and stop the timer). At time of writing there is an iOS app that uses the API available here [https://onlyt.app]
 
 **Programming API => Throttled** - Check to throttle API requests when they become too many. Default is on.
 
