@@ -1,6 +1,6 @@
 # Introduction
 
-OnlyT contains a built-in web server and offers a simple web API that allows clients to query and control the timer while it's running.
+OnlyT contains a built-in web server and offers a simple web API that allows clients to query and control the timer while it's running. At time of writing there is an iOS app that uses the API available here: [https://onlyt.app](https://onlyt.app)
 
 # Description
 
