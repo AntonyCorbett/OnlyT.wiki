@@ -48,7 +48,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Remote access**
 
-OnlyT has a built-in web server to provide a clock in a web browser (typically on a remote device), and also to allow [[mobile apps|Programming-Interface-(API)]] to control the timer functions. Android and iOS remote control apps are available here: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
+OnlyT has a built-in web server to provide a clock in a web browser (typically on a remote device), and also to allow [[mobile apps|Programming-Interface-(API)]] to control the timer functions. Information about Android and iOS remote control apps are available here: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
 
 **Remote access => Port** - Select the port that the OnlyT web server listens on.
 
