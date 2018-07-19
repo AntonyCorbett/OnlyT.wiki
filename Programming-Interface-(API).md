@@ -1,6 +1,6 @@
 # Introduction
 
-OnlyT contains a built-in web server and offers a simple web API that allows clients to query and control the timer while it's running. At time of writing there is an iOS app that uses the API available here: [https://onlyt.app](https://onlyt.app)
+OnlyT contains a built-in web server and offers a simple web API that allows clients to query and control the timer while it's running. Information about Android and iOS remote control apps are available here: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
 
 # Description
 
