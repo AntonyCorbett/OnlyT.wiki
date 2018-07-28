@@ -86,6 +86,14 @@ Note that you can't close the application when a timer is active; you must stop 
 
 Note that the green sector displayed on the analogue clock during timing represents the duration of the current talk. For the sake of clarity, when a talk is over 60 minutes in length, the clock only displays the sector during the final 60 minutes of the talk.
 
+## Command-Line Options
+
+You can specify the "/id=" command-line option to include a unique identifier when storing settings. For example, if you append "/id=Warwick" (without the quotation marks) to the target of an OnlyT desktop shortcut and then launch the program, any settings you create will be specific to the "Warwick" shortcut.
+
+The "--nogpu" switch can be specified if you want to disable all hardware graphics acceleration for the OnlyT application. This should only be used if the main window does not render properly (very occasionally a graphics device driver is incompatible with Microsoft WPF applications).
+
+The "--nosettings" switch can be specified if you want to disable the "Settings" button.
+
 # Log
 
 OnlyT maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the Documents\OnlyT\Logs folder.
