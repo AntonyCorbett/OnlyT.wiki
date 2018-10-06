@@ -94,6 +94,8 @@ The "--nogpu" switch can be specified if you want to disable all hardware graphi
 
 The "--nosettings" switch can be specified if you want to disable the "Settings" button.
 
+The "--nomutex" switch allows you to run multiple instances of the application, e.g. if you want to use it as a simple clock display on one monitor and as a timer on another. You should normally ensure that the instances have different "/id" values (see above) so that the settings can be configured independently for each instance.
+
 # Log
 
 OnlyT maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the Documents\OnlyT\Logs folder.
