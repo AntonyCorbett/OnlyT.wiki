@@ -28,6 +28,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly. Note that this settings isn't automatically saved between sessions.
 
+**Automatic mode => Circuit visit toggle** - Check this box to display a "Circuit visit" toggle button on the operator page.
+
 **Automatic mode => Persist student time** - Check this box if you want to display a student's talk duration after the conclusion of the talk. This can be useful for the chairman.
 
 **Bell => Enabled** - Check this box to enable the automatic timer bell.
