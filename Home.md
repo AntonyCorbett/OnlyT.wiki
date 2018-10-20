@@ -20,6 +20,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Main => Digital clock format** - Specify the format of the digital clock in the timer window. OnlyT automatically detects your regional setting at start up but you can override it here. Note that if you choose to show "am/pm" designations, the seconds are _not_ shown (to improve legibility).
 
+**Main => Show seconds** - Show seconds on the digital clock (when displaying time of day). Note that if you choose to display "am/pm" designations then this option is disabled (see above under Digital clock format).
+
 **Automatic mode => Meeting** - When in automatic mode, OnlyT automatically selects either the midweek or weekend meeting based on the current date. However, you are free to manually choose the meeting from this dropdown list. If you manually change the setting, the chosen meeting ("midweek" or "weekend") remains selected until OnlyT is closed.
 
 **Automatic mode => Midweek and Weekend adaptive modes** - adaptive mode is a way of automatically adjusting the times of talks as the meeting progresses. This works by analysing the _planned_ and _actual_ start times of the talks to determine whether subsequent items should be reduced in length (_One-way_ and _Two-way modes_) or extended (_Two-way_ mode only). As part of the heuristic, Only-T deduces the start time of the meeting based on the start of the first timer ('snapping' to the nearest quarter of an hour). Note that some item durations are never adapted - it depends on the meeting format.
