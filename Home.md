@@ -32,6 +32,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => Persist student time** - Check this box if you want to display a student's talk duration after the conclusion of the talk. This can be useful for the chairman.
 
+**Automatic mode => JW Library compatibility mode** - If checked, OnlyT will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the displays. This is typically used if you want to show the meeting countdown timer on the main media displays. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitors.
+
 **Bell => Enabled** - Check this box to enable the automatic timer bell.
 
 **Bell => Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
@@ -39,6 +41,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 **Timer window => Full-screen clock mode** - Select the elements you want to display on the timer window when it is showing the time of day in full-screen mode.
 
 **Timer window => Split-screen width** - Use the slider to adjust the width of the clock panel in timer mode. Note that if you set the clock panel to 100% width then the timer is never displayed on the Timer window (you can use this feature to display a standard wall clock).
+
+**Timer window => Show frame** - Check this box to frame the timer clock (with a border and graduated background - not to everyone's taste).
 
 **Timer window => Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
 
@@ -60,21 +64,25 @@ OnlyT has a built-in web server to provide a clock in a web browser (typically o
 
 **Web clock => Enabled** - Check to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
 
-**Programming API => Enabled** - Check to enable the use of the API to control OnlyT functions (e.g. start and stop the timer). Information about Android and iOS remote control apps are available here: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
-
-**Programming API => Throttled** - Check to throttle API requests when they become too many. Default is on.
-
-**Programming API => Code** - Enter a code that must be supplied by API clients (optional).
-
 The URL for the web clock is displayed along with a corresponding QR Code.
 
-**Meeting countdown => Enable meeting countdown** - Check this box to display a 5-minute countdown to the start of your meeting.
+**Remote Apps => Enabled** - Check to enable the use of the API to control OnlyT functions (e.g. start and stop the timer). Information about Android and iOS remote control apps are available here: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
+
+**Remote Apps => Throttled** - Check to throttle API requests when they become too many. Default is on.
+
+**Remote Apps => Access code** - Enter a code that must be supplied by API clients (optional).
+
+**Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting.
+
+**Meeting countdown => Show frame** - Check this box to frame the countdown timer (with a border and graduated background).
 
 **Meeting countdown => Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
 
 **Miscellaneous => Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
 
 **Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows. Note that if the media window is displayed, Only-T will automatically adopt an 'always on top' mode to prevent the application window getting stuck behind the media window.
+
+**Miscellaneous => Language** - Choose a user-interface language. 
 
 # Operation
 
