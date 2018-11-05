@@ -74,6 +74,10 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting.
 
+**Meeting countdown => Location** - Specify the on-screen location of the countdown panel (only applicable when Zoom level is less than max).
+
+**Meeting countdown => Zoom level** - Specify the size of the countdown panel.
+
 **Meeting countdown => Show frame** - Check this box to frame the countdown timer (with a border and graduated background).
 
 **Meeting countdown => Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
