@@ -1,0 +1,1 @@
+OnlyT can produce a detailed timing report for the standard Midweek and Weekend meetings.
