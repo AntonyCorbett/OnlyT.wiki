@@ -36,6 +36,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => Generate reports** - Check this option to produce timing reports in PDF format. The reports are stored in the Documents\OnlyT\TimingReports folder. Click on the folder icon to open the folder in Windows File Explorer. Note that reports are only produced when in "Automatic" mode (covering the standard midweek and weekend meetings). OnlyT uses a heuristic to determine whether the timing values correspond to a those of a _real_ meeting schedule, so don't be surprised if you fail to generate a test report!
 
+See [[Timing Reports|Timing-Reports]] for additional information.
+
 **Bell => Enabled** - Check this box to enable the automatic timer bell.
 
 **Bell => Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
