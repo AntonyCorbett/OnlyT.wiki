@@ -34,6 +34,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => JW Library compatibility mode** - If checked, OnlyT will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the displays. This is typically used if you want to show the meeting countdown timer on the main media displays. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitors.
 
+**Automatic mode => Generate reports** - Check this option to produce timing reports in PDF format. The reports are stored in the Documents\OnlyT\TimingReports folder. Click on the folder icon to open the folder in Windows File Explorer. Note that reports are only produced when in "Automatic" mode (covering the standard midweek and weekend meetings). OnlyT uses a heuristic to determine whether the timing values correspond to a those of a _real_ meeting schedule, so don't be surprised if you fail to generate a test report!
+
 **Bell => Enabled** - Check this box to enable the automatic timer bell.
 
 **Bell => Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
@@ -70,6 +72,10 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Remote Apps => Throttled** - Check to throttle API requests when they become too many. Default is on.
 
+**Remote Apps => IP address** - Read-only (for reference only).
+
+**Remote Apps => Port** - Read-only (for reference only). See the Remote Access section if you want to change the port.
+
 **Remote Apps => Access code** - Enter a code that must be supplied by API clients (optional).
 
 **Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting.
@@ -86,7 +92,9 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows. Note that if the media window is displayed, Only-T will automatically adopt an 'always on top' mode to prevent the application window getting stuck behind the media window.
 
-**Miscellaneous => Language** - Choose a user-interface language. 
+**Miscellaneous => Logging level** - Select a suitable logging level (default is "Information"). OnlyT records some diagnostic information to a file in the Documents\OnlyT\Logs folder. This may be of some use if you run into problems. Please only use the "Verbose" and "Debug" options when diagnosing issues.
+
+**Miscellaneous => Language** - Choose a user-interface language. Note that you must close down and re-open OnlyT after making a language change.
 
 # Operation
 
