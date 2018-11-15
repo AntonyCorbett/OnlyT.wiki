@@ -36,3 +36,10 @@
 
 **A.** No. If you must change the location, please consider using a Windows symbolic link. Or perhaps use a cloud drive to automatically sync the contents of the relevant folder.
 
+## Picture-in-Picture (several related questions)
+
+**Q.** Can I display the timer in a small section of another monitor? Can I display media content from another application in part of the timer monitor? Can I display media on the timer monitor and revert to the timer when the media closes?
+
+**A.** Advanced switching of monitor content is best accomplished using hardware switches or software such as OBS.
+
+
