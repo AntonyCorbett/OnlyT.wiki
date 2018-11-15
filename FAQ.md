@@ -2,6 +2,37 @@
 
 ## Countdown Timer Overlay
 
-**Q** Can the countdown timer be made to overlay the JW Library year text?
+**Q.** Can the countdown timer be made to overlay the JW Library year text?
 
-**A** No. If you want to display the countdown on your media monitors, enable the OnlyT "JW Compatibility" mode and allow the timer to take over the monitor for the countdown duration.
+**A.** No. If you want to display the countdown on your media monitors, enable the OnlyT "JW Compatibility" mode and allow the timer to take over the monitor for the countdown duration.
+
+## Countdown Duration
+
+**Q.** Can the countdown duration be changed?
+
+**A.** No it has a fixed 5-minute duration.
+
+## Countdown on Web Clock
+
+**Q.** Can the countdown be displayed on the web clock?
+
+**A.** No.
+
+## Timer Count up on Web Clock
+
+**Q.** Can the web clock timer be made to count up rather than down?
+
+**A.** No.
+
+## Background Music
+
+**Q.** Can OnlyT play background music?
+
+**A.** No. JW Library is to be used for playing background music - it has a music shuffle function.
+
+## Timing Report Folder
+
+**Q.** Can the Timing Report folder be changed?
+
+**A.** No. If you must change the location, please consider using a Windows symbolic link. Or perhaps use a cloud drive to automatically sync the contents of the relevant folder.
+
