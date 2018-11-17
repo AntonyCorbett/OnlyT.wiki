@@ -6,6 +6,12 @@
 
 **A.** No. If you want to display the countdown on your media monitors, enable the OnlyT "JW Compatibility" mode and allow the timer to take over the monitor for the countdown duration.
 
+## JW Compatibility Mode
+
+**Q.** The countdown is not shown. Or, the Year text is not re-displayed when the countdown finishes.
+
+**A.** Please see [[JW Library Compatibility|JW-Library-Compatibility]].
+
 ## Countdown Duration
 
 **Q.** Can the countdown duration be changed?
