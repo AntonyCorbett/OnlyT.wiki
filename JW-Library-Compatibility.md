@@ -2,7 +2,7 @@ If you are using OnlyT in addition to JW Library, and want to show the countdown
 
 1. Set the "JW Library compatibility mode" in OnlyT settings.
 1. Make sure the Windows desktop background is black. This minimizes the distraction caused when control changes from one application to the other.
-1. Ensure that OnlyT is active when the countdown is to start. If JW Library is active at the time the countdown starts, OnlyT will be unable to display the countdown. This is a restriction imposed by Windows which prevents a window belonging to the current application from being "hi-jacked" by another processs.
+1. Ensure that OnlyT is active when the countdown is to start. If _JW Library_ is active at the time the countdown starts, OnlyT will be unable to override the year text to display the countdown. This is a restriction imposed by Windows which prevents a window belonging to the current application from being "hi-jacked" by another processs.
 
 ### Technical note on the JW Library JWL media window
 
