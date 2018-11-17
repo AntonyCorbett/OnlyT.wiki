@@ -80,7 +80,7 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Remote Apps => Access code** - Enter a code that must be supplied by API clients (optional).
 
-**Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting.
+**Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting. If you are using JW Library for media playback, it is recommended that you do _not_ display the countdown on the main media monitors. However, if you choose to do so, please enable the "JW Compatibility" mode, and read the section [[JW Library Compatibility|JW-Library-Compatibility]].
 
 **Meeting countdown => Location** - Specify the on-screen location of the countdown panel (only applicable when Zoom level is less than max).
 
