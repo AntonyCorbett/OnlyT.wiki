@@ -1,6 +1,6 @@
 This page provides brief instructions on using the OnlyT meeting timer software. It runs on Windows 10 and requires .NET framework 4.7
 
-This page in [Polish]{https://github.com/bergerchemical/OnlyT/wiki/Instrukcja).
+This page in [Polish](https://github.com/bergerchemical/OnlyT/wiki/Instrukcja).
 
 # Installation
 
