@@ -52,7 +52,7 @@ See [[Timing Reports|Timing-Reports]] for additional information.
 
 **Timer window => Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
 
-**Timer window => Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used). Note that the timer on the web clock always counts down regardless of this setting.
+**Timer window => Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used). 
 
 **Timer window => Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
 
