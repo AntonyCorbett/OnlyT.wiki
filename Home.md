@@ -6,6 +6,8 @@ Also see this page translated into [Polish](https://github.com/bergerchemical/On
 
 Download and run the [OnlyTSetup.exe](https://github.com/AntonyCorbett/OnlyT/releases/latest) file. OnlyT doesn't install system DLLs, register files or otherwise mess with your system. When installation is complete, run OnlyT from the desktop shortcut or Windows Start menu.
 
+Please also see this note about [[Malware]].
+
 # Configuration
 
 ## In Brief
