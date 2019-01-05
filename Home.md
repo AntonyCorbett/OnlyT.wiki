@@ -129,3 +129,7 @@ The "--nomutex" switch allows you to run multiple instances of the application, 
 # Log
 
 OnlyT maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the Documents\OnlyT\Logs folder.
+
+# Tech Support
+
+If you need help or want to report report bugs please do so in the [Issues](https://github.com/AntonyCorbett/OnlyT/issues) page (use the **New issue** button and follow the instructions). Note that all of these pages are in the public domain.
