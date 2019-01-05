@@ -14,19 +14,13 @@
 
 ## Countdown Duration
 
-**Q.** Can the countdown duration be changed?
+**Q.** Can the pre-meeting countdown duration be changed?
 
 **A.** No it has a fixed 5-minute duration.
 
 ## Countdown on Web Clock
 
-**Q.** Can the countdown be displayed on the web clock?
-
-**A.** No.
-
-## Timer Count up on Web Clock
-
-**Q.** Can the web clock timer be made to count up rather than down?
+**Q.** Can the pre-meeting countdown be displayed on the web clock?
 
 **A.** No.
 
@@ -48,4 +42,8 @@
 
 **A.** Advanced switching of monitor content is best accomplished using hardware switches or software such as OBS.
 
+## Assembly Timing
 
+**Q.** Can OnlyT be used for timing assembly programmes?
+
+**A.** Yes. Please use the "file-based" mode and create a talk schedule that corresponds to the agenda for the assembly day. See the wiki for further information.
