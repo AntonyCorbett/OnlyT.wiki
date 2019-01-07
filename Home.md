@@ -42,7 +42,9 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 See [[Timing Reports|Timing-Reports]] for additional information.
 
-**Bell => Enabled** - Check this box to enable the automatic timer bell.
+**Bell => Enabled** - Check this box to enable the timer bell. When applicable, a bell icon is displayed top left of the main window. If a talk runs overtime, the bell sounds (if the "Automatically sound" option is enabled). Alternatively, you can click the icon to sound the bell manually.
+
+**Bell => Automatically sound** - check this box to have the bell sound automatically.
 
 **Bell => Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
 
