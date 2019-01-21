@@ -47,3 +47,9 @@
 **Q.** Can OnlyT be used for timing assembly programmes?
 
 **A.** Yes. Please use the "file-based" mode and create a talk schedule that corresponds to the agenda for the assembly day. See the wiki for further information.
+
+## Meeting Schedule 
+
+**Q.** I have selected automatic mode - why don't the OnlyT talk items match the meeting schedule?
+
+**A.** As you may know, the midweek talks vary in number and duration from one week to the next. OnlyT gathers the required meeting timer data from an internet feed which is then cached locally for a few weeks. Please make sure you have an unfiltered internet connection (at least periodically).
