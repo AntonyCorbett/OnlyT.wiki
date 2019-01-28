@@ -38,6 +38,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => JW Library compatibility mode** - If checked, OnlyT will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the displays. This is typically used if you want to show the meeting countdown timer on the main media displays. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitors. See also [[JW Library Compatibility|JW-Library-Compatibility]].
 
+Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] which offers a better solution to the interoperation between JW Library and other media applications like OnlyT.
+
 **Automatic mode => Generate reports** - Check this option to produce timing reports in PDF format. The reports are stored in the Documents\OnlyT\TimingReports folder. Click on the folder icon to open the folder in Windows File Explorer. Note that reports are only produced when in "Automatic" mode (covering the standard midweek and weekend meetings). OnlyT uses a heuristic to determine whether the timing values correspond to a those of a _real_ meeting schedule, so don't be surprised if you fail to generate a test report!
 
 See [[Timing Reports|Timing-Reports]] for additional information.
