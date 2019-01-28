@@ -15,4 +15,8 @@ In Windows 10 UWP apps there is an optional "full-screen" mode for applications 
 
 When the media window (e.g. year text or a video) is displayed, JW Library shows it in this special full-screen mode. This means that if you open another window (or even drag a window from another monitor onto it), it will minimize (Windows thinks you want to show something else and so pushes the JW Library media window out of the way). This makes it fairly fragile, so take care! 
 
+## JwlMediaWin
+
+Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] which offers a better solution to the interoperation between JW Library and other media applications like OnlyT.
+
 "JW Library" is a registered trademark of Watch Tower Bible and Tract Society of Pennsylvania.
