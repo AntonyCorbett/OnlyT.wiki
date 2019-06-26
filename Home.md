@@ -96,6 +96,8 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Meeting countdown => Show frame** - Check this box to frame the countdown timer (with a border and graduated background).
 
+**Meeting countdown => Duration (mins)** - Specify the duration of the countdown timer in minutes. Select from the drop-down list.
+
 **Meeting countdown => Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
 
 **Miscellaneous => Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
