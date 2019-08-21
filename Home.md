@@ -96,6 +96,8 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Meeting countdown => Show frame** - Check this box to frame the countdown timer (with a border and graduated background).
 
+**Meeting countdown => Transparent background** - Check this box to make the background transparent. If unchecked, the background is black. Note that if you want to use the transparency option to display the countdown on top of the JW Library year text you must use the JwlMediaWin tool (https://github.com/AntonyCorbett/JwlMediaWin).
+
 **Meeting countdown => Elements** - Choose whether to show dial, digital time or both.
 
 **Meeting countdown => Duration (mins)** - Specify the duration of the countdown timer in minutes. Select from the drop-down list.
