@@ -136,6 +136,8 @@ The "--nosettings" switch can be specified if you want to disable the "Settings"
 
 The "--nomutex" switch allows you to run multiple instances of the application, e.g. if you want to use it as a simple clock display on one monitor and as a timer on another. You should normally ensure that the instances have different "/id" values (see above) so that the settings can be configured independently for each instance.
 
+Use the "/monitor=" and "/cmonitor=" command-line options to specify the timer and countdown monitors. These settings will override those stored in your program options. Note that the value specified must be a number and should correspond to the location of the monitor as it appears in the list of monitors (see Settings page). For example, if you want to specify that the timer monitor is the one that appears first in the list of displays, specify "/monitor=1".
+
 # Log
 
 OnlyT maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the Documents\OnlyT\Logs folder.
