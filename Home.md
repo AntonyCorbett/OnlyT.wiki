@@ -54,7 +54,13 @@ See [[Timing Reports|Timing-Reports]] for additional information.
 
 **Timer window => Split-screen width** - Use the slider to adjust the width of the clock panel in timer mode. Note that if you set the clock panel to 100% width then the timer is never displayed on the Timer window (you can use this feature to display a standard wall clock).
 
-**Timer window => Show frame** - Check this box to frame the timer clock (with a border and graduated background - not to everyone's taste).
+**Timer window => Clock frame** - Check this box to display a border frame around the clock.
+
+**Timer window => Timer frame** - Check this box to display a border frame around the timer.
+
+**Timer window => Clock background gradient** - Check this box to display a background gradient behind the clock.
+
+**Timer window => Timer background gradient** - Check this box to display a background gradient behind the timer.
 
 **Timer window => Time of day under timer** - Check this box to display the time of day under the timer (this is generally only used when you choose to hide the left-hand clock panel using the split-screen slider).
 
