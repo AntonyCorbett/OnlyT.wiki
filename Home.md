@@ -18,6 +18,8 @@ Optionally select a Timer window in the Settings page - this is used to project 
 
 This section describes each of the settings in detail. Note that I try to keep the documentation up-to-date and it may at times refer to functions or settings that are only available in a pre-release version of the software.
 
+### Main
+
 **Main => Monitor** - OnlyT lists all of the display devices attached to your PC. Select one so that the timer window is visible to the speaker. Set to "None" if not required.
 
 **Main => Mode** - Choose an Operating mode (Manual, File-based or Automatic). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using the "increment" and "decrement" buttons in the main window). In Automatic mode (the default), OnlyT chooses meeting items based on current date. Note that automatic mode _requires an unfiltered internet connection_ so that OnlyT can periodically download the meeting schedules. In File-based mode you can specify an xml file named "talk_schedule.xml" containing the meeting items and store it in your "Documents\OnlyT" folder. A sample xml file is contained in the root of the OnlyT installation folder; you should modify it to suit your needs and copy it to your "Documents\OnlyT" folder. File-based mode is for advanced users.
@@ -25,6 +27,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 **Main => Digital clock format** - Specify the format of the digital clock in the timer window. OnlyT automatically detects your regional setting at start up but you can override it here. Note that if you choose to show "am/pm" designations, the seconds are _not_ shown (to improve legibility).
 
 **Main => Show seconds** - Show seconds on the digital clock (when displaying time of day). Note that if you choose to display "am/pm" designations then this option is disabled (see above under Digital clock format).
+
+### Automatic Mode
 
 **Automatic mode => Meeting** - When in automatic mode, OnlyT automatically selects either the midweek or weekend meeting based on the current date. However, you are free to manually choose the meeting from this dropdown list. If you manually change the setting, the chosen meeting ("midweek" or "weekend") remains selected until OnlyT is closed.
 
@@ -44,11 +48,15 @@ Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] whic
 
 See [[Timing Reports|Timing-Reports]] for additional information.
 
+### Bell
+
 **Bell => Enabled** - Check this box to enable the timer bell. When applicable, a bell icon is displayed top left of the main window. If a talk runs overtime, the bell sounds (if the "Automatically sound" option is enabled). Alternatively, you can click the icon to sound the bell manually.
 
 **Bell => Automatically sound** - check this box to have the bell sound automatically.
 
 **Bell => Volume** - Adjust the volume of the timer bell. Note that the source of the bell audio is a file named "bell.mp3" - you can provide an alternative bell.mp3 file if you wish. Audio is sent to Windows default audio playback device.
+
+### Timer Window
 
 **Timer window => Full-screen clock mode** - Select the elements you want to display on the timer window when it is showing the time of day in full-screen mode.
 
@@ -66,13 +74,15 @@ See [[Timing Reports|Timing-Reports]] for additional information.
 
 **Timer window => Timer counts up** - Check to make the timer count up rather than down. This is generally thought to be more difficult because there is no indication of target time (which is not really workable if adaptive timing is used). 
 
-**Timer window => Show duration sector on analogue clock** - Check to display the green timer sector on the analgue clock.
+**Timer window => Show sector on analogue clock** - Check to display the green timer duration sector on the analgue clock.
 
 **Timer window => Show mouse pointer** - Check to show the mouse pointer when the mouse is over the timer window. Default is off.
 
+**Timer window => Flat clock** - Check to display the analogue clock without the 3D effects (a subtle difference!)
+
 **Timer window => Persist talk duration** - Specify how long the final talk duration should be displayed after the conclusion of a talk (this can be useful for the chairman). This only applies to talks with the "persist" attribute such as student talks in Automatic mode.
 
-**Remote access**
+### Remote Access
 
 OnlyT has a built-in web server to provide a clock in a web browser (typically on a remote device), and also to allow [[mobile apps|Programming-Interface-(API)]] to control the timer functions. Information about Android and iOS remote control apps are available here: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
 
@@ -80,9 +90,13 @@ OnlyT has a built-in web server to provide a clock in a web browser (typically o
 
 **Remote access => Reserve port** - Click this button to reserve the port after you have selected it. An administrative role is needed and you will be prompted to elevate.
 
+### Web Clock
+
 **Web clock => Enabled** - Check to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
 
 The URL for the web clock is displayed along with a corresponding QR Code.
+
+### Remote Apps
 
 **Remote Apps => Enabled** - Check to enable the use of the API to control OnlyT functions (e.g. start and stop the timer). Information about Android and iOS remote control apps are available here: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
 
@@ -93,6 +107,8 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 **Remote Apps => Port** - Read-only (for reference only). See the Remote Access section if you want to change the port.
 
 **Remote Apps => Access code** - Enter a code that must be supplied by API clients (optional).
+
+### Meeting Countdown
 
 **Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting. If you are using JW Library for media playback, it is recommended that you do _not_ display the countdown on the main media monitors. However, if you choose to do so, please enable the "JW Compatibility" mode, and read the section [[JW Library Compatibility|JW-Library-Compatibility]].
 
@@ -109,6 +125,8 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 **Meeting countdown => Duration (mins)** - Specify the duration of the countdown timer in minutes. Select from the drop-down list.
 
 **Meeting countdown => Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
+
+### Miscellaneous
 
 **Miscellaneous => Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
 
