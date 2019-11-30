@@ -34,6 +34,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => Midweek and Weekend adaptive modes** - adaptive mode is a way of automatically adjusting the times of talks as the meeting progresses. This works by analysing the _planned_ and _actual_ start times of the talks to determine whether subsequent items should be reduced in length (_One-way_ and _Two-way modes_) or extended (_Two-way_ mode only). As part of the heuristic, Only-T deduces the start time of the meeting based on the start of the first timer ('snapping' to the nearest quarter of an hour). Note that some item durations are never adapted - it depends on the meeting format. The adaption of the timers (whether deductions or additions are involved) is proportional to the planned duration of each item.
 
+**Automatic mode => Weekend includes Friday** - Check this box if your weekend meeting is scheduled on a Friday - it simply extends the weekend to Friday - Sunday.
+
 **Automatic mode => Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly. Note that this settings isn't automatically saved between sessions.
 
 **Automatic mode => Circuit visit toggle** - Check this box to display a "Circuit visit" toggle button on the operator page.
@@ -161,6 +163,8 @@ The "--nosettings" switch can be specified if you want to disable the "Settings"
 The "--nomutex" switch allows you to run multiple instances of the application, e.g. if you want to use it as a simple clock display on one monitor and as a timer on another. You should normally ensure that the instances have different "/id" values (see above) so that the settings can be configured independently for each instance.
 
 Use the "/monitor=" and "/cmonitor=" command-line options to specify the timer and countdown monitors. These settings will override those stored in your program options. Note that the value specified must be a number and should correspond to the location of the monitor as it appears in the list of monitors (see Settings page). For example, if you want to specify that the timer monitor is the one that appears first in the list of displays, specify "/monitor=1".
+
+The "/datetime=" option is generally only used for test purposes. It allows you to override the _real_ date and time and make OnlyT work with a _fictitous_ date and time. For example if you use /datetime="2020-12-01:10:00" OnlyT will assume the date and time at program launch is 1st Dec 2020, 10:00am. Use the 24-hour clock and the exact format shown above.
 
 # Log
 
