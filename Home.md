@@ -22,6 +22,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Main => Monitor** - OnlyT lists all of the display devices attached to your PC. Select one so that the timer window is visible to the speaker. Set to "None" if not required.
 
+**Main => Windowed** - Check this box if you want to display the timer in a movable/sizeable window rather than on a specific monitor. This can be useful when you want to include the timer in a composite scene for broadcast. Note that some of the timer styling options are not available when this mode is used.
+
 **Main => Mode** - Choose an Operating mode (Manual, File-based or Automatic). The Operating Mode determines how the meeting items are sourced. In Manual mode, there are no meeting items and you have to specify the time of each item manually (using the "increment" and "decrement" buttons in the main window). In Automatic mode (the default), OnlyT chooses meeting items based on current date. Note that automatic mode _requires an unfiltered internet connection_ so that OnlyT can periodically download the meeting schedules. In File-based mode you can specify an xml file named "talk_schedule.xml" containing the meeting items and store it in your "Documents\OnlyT" folder. A sample xml file is contained in the root of the OnlyT installation folder; you should modify it to suit your needs and copy it to your "Documents\OnlyT" folder. File-based mode is for advanced users.
 
 **Main => Digital clock format** - Specify the format of the digital clock in the timer window. OnlyT automatically detects your regional setting at start up but you can override it here. Note that if you choose to show "am/pm" designations, the seconds are _not_ shown (to improve legibility).
@@ -113,6 +115,8 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 ### Meeting Countdown
 
 **Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting. If you are using JW Library for media playback, it is recommended that you do _not_ display the countdown on the main media monitors. However, if you choose to do so, please enable the "JW Compatibility" mode, and read the section [[JW Library Compatibility|JW-Library-Compatibility]].
+
+**Meeting countdown => Windowed** - Check this box if you want to display the meeting countdown in a movable/sizeable window rather than on a specific monitor. This can be useful when you want to include it in a composite scene for broadcast.
 
 **Meeting countdown => Location** - Specify the on-screen location of the countdown panel (only applicable when Zoom level is less than max).
 
