@@ -116,7 +116,7 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting. If you are using JW Library for media playback, it is recommended that you do _not_ display the countdown on the main media monitors. However, if you choose to do so, please enable the "JW Compatibility" mode, and read the section [[JW Library Compatibility|JW-Library-Compatibility]].
 
-**Meeting countdown => Windowed** - Check this box if you want to display the meeting countdown in a movable/sizeable window rather than on a specific monitor. This can be useful when you want to include it in a composite scene for broadcast.
+**Meeting countdown => Windowed** - Check this box if you want to display the meeting countdown in a movable/sizeable window rather than on a specific monitor. This can be useful when you want to include it in a composite scene for broadcast. Note that windowed mode and transparent mode (see below) are incompatible.
 
 **Meeting countdown => Location** - Specify the on-screen location of the countdown panel (only applicable when Zoom level is less than max).
 
@@ -124,7 +124,7 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Meeting countdown => Show frame** - Check this box to frame the countdown timer (with a border and graduated background).
 
-**Meeting countdown => Transparent background** - Check this box to make the background transparent. If unchecked, the background is black. Note that if you want to use the transparency option to display the countdown on top of the JW Library year text you must use the JwlMediaWin tool (https://github.com/AntonyCorbett/JwlMediaWin).
+**Meeting countdown => Transparent background** - Check this box to make the background transparent. If unchecked, the background is black. Note that if you want to use the transparency option to display the countdown on top of the JW Library year text you must use the JwlMediaWin tool (https://github.com/AntonyCorbett/JwlMediaWin). Note that transparent mode and windowed mode are incompatible.
 
 **Meeting countdown => Elements** - Choose whether to show dial, digital time or both.
 
