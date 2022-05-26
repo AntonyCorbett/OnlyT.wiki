@@ -38,7 +38,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => Weekend includes Friday** - Check this box if your weekend meeting is scheduled on a Friday - it simply extends the weekend to Friday - Sunday.
 
-**Automatic mode => Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly. Note that this settings isn't automatically saved between sessions.
+**Automatic mode => Circuit visit** - Check this box if it is the week of the circuit visit. OnlyT automatically adjusts the schedule of talks accordingly. Note that this settings isn't automatically saved between sessions. See also the "--covisit" command-line argument for another way of settings this option.
 
 **Automatic mode => Circuit visit toggle** - Check this box to display a "Circuit visit" toggle button on the operator page.
 
@@ -169,6 +169,8 @@ The "--nomutex" switch allows you to run multiple instances of the application, 
 Use the "/monitor=" and "/cmonitor=" command-line options to specify the timer and countdown monitors. These settings will override those stored in your program options. Note that the value specified must be a number and should correspond to the location of the monitor as it appears in the list of monitors (see Settings page). For example, if you want to specify that the timer monitor is the one that appears first in the list of displays, specify "/monitor=1".
 
 The "/datetime=" option is generally only used for test purposes. It allows you to override the _real_ date and time and make OnlyT work with a _fictitous_ date and time. For example if you use /datetime="2020-12-01:10:00" OnlyT will assume the date and time at program launch is 1st Dec 2020, 10:00am. Use the 24-hour clock and the exact format shown above.
+
+The "--covisit" command-line argument can be used to set the Circuit visit option. This is more commonly set in the Options page, but the command-line argument opens up some more possibilities.
 
 # Log
 
