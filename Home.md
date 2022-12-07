@@ -42,7 +42,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Automatic mode => Circuit visit toggle** - Check this box to display a "Circuit visit" toggle button on the operator page.
 
-**Automatic mode => Persist student time** - Check this box if you want to display a student's talk duration after the conclusion of the talk. This can be useful for the chairman.
+**Automatic mode => Persist student time** - Check this box if you want to display a student's talk duration after the conclusion of the talk. This can be useful for the chairman. The display shows how long the student talk took. This static display remains on-screen for a little over 1 minute so that the chairman can refer to it if needed. When the minute is up, the timer display reverts to the standard clock - giving the chairman notice that his allotted time is up. (the chairman needs to understand these cues.)
 
 **Automatic mode => JW Library compatibility mode** - If checked, OnlyT will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the displays. This is typically used if you want to show the meeting countdown timer on the main media displays. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitors. See also [[JW Library Compatibility|JW-Library-Compatibility]].
 
