@@ -1,10 +1,12 @@
-This page provides brief instructions on using the OnlyT meeting timer software. It runs on Windows 10 and requires .NET 5
+This page provides brief instructions on using the OnlyT meeting timer software. It runs on Windows 10 and 11.
 
 See this page translated into [Polish](https://github.com/bergerchemical/OnlyT/wiki/Instrukcja), [Spanish](https://github.com/fprietorossi/OnlyT/wiki).
 
 # Installation
 
 Download and run the [OnlyTSetup.exe](https://github.com/AntonyCorbett/OnlyT/releases/latest) file. OnlyT doesn't install system DLLs, register files or otherwise mess with your system. When installation is complete, run OnlyT from the desktop shortcut or Windows Start menu.
+
+Alternatively, you can download the [OnlyTPortable.zip](https://github.com/AntonyCorbett/OnlyT/releases/latest) file, unzip it to a folder and use the OnlyT.exe to run the application.
 
 Please also see this note about [[Malware]].
 
@@ -137,6 +139,10 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 **Miscellaneous => Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
 
 **Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows. Note that if the media window is displayed, Only-T will automatically adopt an 'always on top' mode to prevent the application window getting stuck behind the media window.
+
+**Miscellaneous => Shrink on minimise** - When checked, this option ensures that the main window is reduced in size rather than minimised to the taskbar (as is typical).
+
+**Miscellaneous => Pop-up reminders** - Enable this option to have OnlyT display a pop-up window in the bottom right of your primary monitor reminding you to start the timer. This works by noting when a talk timer (or the pre-meeting countdown) is stopped and then reminding you if you don't start the timer after a defined interval (which depends on the next talk in the series if using Auto mode).
 
 **Miscellaneous => Logging level** - Select a suitable logging level (default is "Information"). OnlyT records some diagnostic information to a file in the Documents\OnlyT\Logs folder. This may be of some use if you run into problems. Please only use the "Verbose" and "Debug" options when diagnosing issues.
 
