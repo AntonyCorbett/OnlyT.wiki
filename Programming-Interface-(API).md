@@ -28,8 +28,8 @@ OnlyT responds with JSON structure in the following format:
 
 ```
 {
-  "lowVersion":[lowest version],
-  "highVersion":[highest version]
+  "lowVersion": [lowest version],
+  "highVersion": [highest version]
 }
 ```
 
@@ -90,20 +90,20 @@ There is no need to provide a security code in your request. A GET request sent 
 
 ```
 {
-    "machineName": "[name of the PC]",
-    "accountName": "[name of the windows account]",
-    "onlyTVersion": "[OnlyT version number]",
+    "machineName": [name of the PC],
+    "accountName": [name of the windows account],
+    "onlyTVersion": [OnlyT version number],
     "apiVersion": {
         "lowVersion": [lowest API version supported],
         "highVersion": [highest API version supported]
     },
     "culture": {
-        "name": "[culture name]",
-        "isoCode2": "[ISO 2-character language code]",
-        "isoCode3": "[ISO 3-character language code]"
+        "name": [culture name],
+        "isoCode2": [ISO 2-character language code],
+        "isoCode3": [ISO 3-character language code]
     },
     "workingSet": [working set memory in bytes],
-    "sessionId": "[OnlyT session Id string]",
+    "sessionId": [OnlyT session Id string],
     "apiEnabled": [true/false],
     "apiThrottled": [true/false],
     "apiCodeRequired": [true/false]
@@ -164,26 +164,26 @@ A GET request sent to the above URI returns the following JSON. It contains 2 ma
 ```
 {
     "status": {
-        "talkId": "[Id of the 'current' talk]",
-        "targetSeconds": "[nominal duration in seconds]",
-        "isRunning": "[true/false]",
-        "timeElapsed": "[time elapsed in the form 00:00:00.000]",
-        "closingSecs": "[duration of closing phase of the talk in seconds]"
+        "talkId": [Id of the 'current' talk],
+        "targetSeconds": [nominal duration in seconds],
+        "isRunning": [true/false],
+        "timeElapsed": [time elapsed in the form 00:00:00.000],
+        "closingSecs": [duration of closing phase of the talk in seconds]
     },
     "timerInfo": [
         {
-            "talkId": "[Id of the talk]",
-            "talkTitle": "[title of the talk]",
-            "meetingSectionNameInternal": "[name of the meeting section]",
-            "meetingSectionNameLocalised": "[localised name of the meeting section]",
-            "originalDurationSecs": "[nominal duration in seconds]",
-            "modifiedDurationSecs": "[manually modified duration in seconds]",
-            "adaptedDurationSecs": "[adapted duration in seconds]",
-            "actualDurationSecs": "[actual duration in seconds]",
-            "usesBell": "[true/false]",
-            "completedTimeSecs": "[time taken in seconds]",
-            "countUp": "[true/false]",
-            "closingSecs": "[duration of closing phase of the talk in seconds]"
+            "talkId": [Id of the talk],
+            "talkTitle": [title of the talk],
+            "meetingSectionNameInternal": [name of the meeting section],
+            "meetingSectionNameLocalised": [localised name of the meeting section],
+            "originalDurationSecs": [nominal duration in seconds],
+            "modifiedDurationSecs": [manually modified duration in seconds],
+            "adaptedDurationSecs": [adapted duration in seconds],
+            "actualDurationSecs": [actual duration in seconds],
+            "usesBell": [true/false],
+            "completedTimeSecs": [time taken in seconds],
+            "countUp": [true/false],
+            "closingSecs": [duration of closing phase of the talk in seconds]
         },
         ...
     ]
@@ -246,8 +246,8 @@ OnlyT returns the following JSON response:
         "talkId": [id of the current talk],
         "targetSeconds": [nominal duration of the current talk in seconds],
         "isRunning": [true/false],
-        "timeElapsed": "[time elapsed in the form 00:00:00.000]",
-        "closingSecs": "[the duration of closing phase of the talk in seconds]"
+        "timeElapsed": [time elapsed in the form 00:00:00.000],
+        "closingSecs": [the duration of closing phase of the talk in seconds]
     }
 }
 ```
@@ -283,7 +283,7 @@ Note that bell must be enabled in the OnlyT options.
 ## Error Handling
 
 Standard http error codes are used where possible. A successful request meets with a response having an "ok" status code (200), but suppose you attempt to GET a talk timer that doesn't exist, e.g. by using the following address:
-`http://[IP address]:8096/api/v2/timers/1234567890`
+`http://[IP address]:8096/api/v4/timers/1234567890`
 
 In this case the OnlyT API returns an http error code 404 ("not found").
 
@@ -291,8 +291,8 @@ The OnlyT API also returns a JSON error object in the following format if more i
 
 ```
 {
-  "errorCode":[An internal error code],
-  "errorMessage":"[Description of the error]",
+  "errorCode": [An internal error code],
+  "errorMessage": [Description of the error],
 }
 ```
 
