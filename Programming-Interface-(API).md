@@ -9,7 +9,7 @@ OnlyT contains a built-in web server and offers a simple web API that allows cli
 The base URI is as follows:
 
 ```
-http://[IP address]:8096/api/v2
+http://[IP address]:8096/api/v4
 ```
 
 Please replace "IP address" with the name or IP address of the PC on which OnlyT is running. You must be able to connect to the machine from your client device, e.g. over a WiFi network. If you use an IP address you should ensure that it is a static address on the network (i.e. not subject to change over time).
@@ -68,14 +68,14 @@ Content-Type: application/json
 Passing the remote access code by the query string is illustrated below:
 
 ```
-api/v2/timers?ApiCode=8273
+api/v4/timers?ApiCode=8273
 ```
 
 The following API calls do _not_ require the code:
 
 ```
 api/
-api/v2/system
+api/v4/system
 ```
 
 ## System
@@ -83,7 +83,7 @@ api/v2/system
 The system API provides access to some basic OnlyT information and has the following URI:
 
 ```
-api/v2/system
+api/v4/system
 ```
 
 There is no need to provide a security code in your request. A GET request sent to the above address returns a single object in the following JSON format:
@@ -131,7 +131,7 @@ The elements are described below:
 You can get the current OnlyT date/time using this URI:
 
 ```
-api/v2/datetime
+api/v4/datetime
 ```
 
 A sample JSON response is shown below:
@@ -154,7 +154,7 @@ The fields are self-explanatory. If you want to display the “current time” i
 The timers API has the following base URI:
 
 ```
-api/v2/timers
+api/v4/timers
 ```
 
 ### Getting the Timer Collection
@@ -164,24 +164,26 @@ A GET request sent to the above URI returns the following JSON. It contains 2 ma
 ```
 {
     "status": {
-        "talkId": [Id of the 'current' talk],
-        "targetSeconds": [nominal duration in seconds],
-        "isRunning": [true/false],
-        "timeElapsed": "[time elapsed in the form 00:00:00.000]"
+        "talkId": "[Id of the 'current' talk]",
+        "targetSeconds": "[nominal duration in seconds]",
+        "isRunning": "[true/false]",
+        "timeElapsed": "[time elapsed in the form 00:00:00.000]",
+        "closingSecs": "[duration of closing phase of the talk in seconds]"
     },
     "timerInfo": [
         {
-            "talkId": [Id of the talk],
+            "talkId": "[Id of the talk]",
             "talkTitle": "[title of the talk]",
             "meetingSectionNameInternal": "[name of the meeting section]",
             "meetingSectionNameLocalised": "[localised name of the meeting section]",
-            "originalDurationSecs": [nominal duration in seconds],
-            "modifiedDurationSecs": [manually modified duration in seconds],
-            "adaptedDurationSecs": [adapted duration in seconds],
-            "actualDurationSecs": [actual duration in seconds],
-            "usesBell": [true/false],
-            "completedTimeSecs": [time taken in seconds],
-            "countUp": [true/false]
+            "originalDurationSecs": "[nominal duration in seconds]",
+            "modifiedDurationSecs": "[manually modified duration in seconds]",
+            "adaptedDurationSecs": "[adapted duration in seconds]",
+            "actualDurationSecs": "[actual duration in seconds]",
+            "usesBell": "[true/false]",
+            "completedTimeSecs": "[time taken in seconds]",
+            "countUp": "[true/false]",
+            "closingSecs": "[duration of closing phase of the talk in seconds]"
         },
         ...
     ]
@@ -198,6 +200,7 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 * targetSeconds - the nominal duration of the talk in seconds.
 * isRunning - a Boolean value indicating whether the timer is currently running.
 * timeElapsed - the currently elapsed duration in the form 00:00:00.000 (hours:minutes:seconds.ms).
+* closingSecs - the duration of closing phase of the talk in seconds.
 
 **timerInfo**
 
@@ -212,13 +215,14 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 * usesBell - a Boolean value indicating whether a bell is to be used.
 * completedTimeSecs - the actual duration taken (only available after a timer is stopped).
 * countUp - a Boolean value indicating whether the timer uses count up (true) or count down (false).
+* closingSecs - the duration of closing phase of the talk in seconds.
 
 ### Getting an Individual Timer
 
 A GET request sent to the following URL retrieves information about the specified talk timer:
 
 ```
-api/v2/timers/[talk id]
+api/v4/timers/[talk id]
 ```
 
 The json response is similar to that described above, except that the timerInfo collection contains a single object.
@@ -228,7 +232,7 @@ The json response is similar to that described above, except that the timerInfo 
 A POST request to the following URL starts a timer:
 
 ```
-api/v2/timers/[talk id]
+api/v4/timers/[talk id]
 ```
 
 OnlyT returns the following JSON response:
@@ -242,7 +246,8 @@ OnlyT returns the following JSON response:
         "talkId": [id of the current talk],
         "targetSeconds": [nominal duration of the current talk in seconds],
         "isRunning": [true/false],
-        "timeElapsed": "[time elapsed in the form 00:00:00.000]"
+        "timeElapsed": "[time elapsed in the form 00:00:00.000]",
+        "closingSecs": "[the duration of closing phase of the talk in seconds]"
     }
 }
 ```
@@ -253,13 +258,14 @@ If `success` is `true`, the timer was successfully started and `currentStatus` r
 * targetSeconds - the nominal duration of the talk in seconds.
 * isRunning - a Boolean value indicating whether the timer is currently running.
 * timeElapsed - the currently elapsed duration in the form 00:00:00.000 (hours:minutes:seconds.ms).
+* closingSecs - the duration of closing phase of the talk in seconds/
 
 ### Stopping a Timer
 
 A DELETE request to the following URL stops a timer:
 
 ```
-api/v2/timers/[talk id]
+api/v4/timers/[talk id]
 ```
 
 For details of the OnlyT response please see above under "Starting a Timer".
@@ -269,7 +275,7 @@ For details of the OnlyT response please see above under "Starting a Timer".
 The timer bell can be sounded by posting to the following URI:
 
 ```
-api/v2/bell
+api/v4/bell
 ```
 
 Note that bell must be enabled in the OnlyT options.
