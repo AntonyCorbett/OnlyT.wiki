@@ -2,7 +2,7 @@
 
 This information was correct at July 2018 (version 10.4.24257 of JW Library for Windows).
 
-If you are using OnlyT in addition to JW Library®, and want to show the countdown timer on the main media monitors, there can be some contention for the media display (TVs or projector).
+If you are using OnlyT in addition to JW Library®, and want to show the "start of meeting" countdown timer on the main media monitors, there can be some contention for the media display (TVs or projector).
 
 In Windows 10 UWP apps there is an optional "full-screen" mode for applications and its windows. You can see this by opening JWL and pressing SHIFT-WIN-ENTER. Notice that this makes JW Library full-screen with no title bar. When in this mode, the application will automatically minimize when another application is brought to the fore on the same monitor (this is apparently a tablet-friendly feature but is not disabled by turning tablet mode off). Use SHIFT-WIN-ENTER to toggle between modes.
 
