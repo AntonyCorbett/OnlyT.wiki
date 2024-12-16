@@ -112,7 +112,7 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 ### Meeting Countdown
 
-**Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting. If you are using JW Library for media playback, it is recommended that you do _not_ display the countdown on the main media monitors. However, if you choose to do so, please enable the "JW Compatibility" mode, and read the section [[JW Library Compatibility|JW-Library-Compatibility]].
+**Meeting countdown => Monitor** - Select a monitor on which to display a 5-minute countdown to the start of your meeting. If you are using JW Library for media playback, it is recommended that you do _not_ display the countdown on the main media monitors. However, if you choose to do so, please read the section [[JW Library Compatibility|JW-Library-Compatibility]].
 
 **Meeting countdown => Windowed** - Check this box if you want to display the meeting countdown in a movable/sizeable window rather than on a specific monitor. This can be useful when you want to include it in a composite scene for broadcast. Note that windowed mode and transparent mode (see below) are incompatible.
 
