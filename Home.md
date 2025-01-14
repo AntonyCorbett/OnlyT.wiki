@@ -140,6 +140,8 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Miscellaneous => Pop-up reminders** - Enable this option to have OnlyT display a pop-up window in the bottom right of your primary monitor reminding you to start the timer. This works by noting when a talk timer (or the pre-meeting countdown) is stopped and then reminding you if you don't start the timer after a defined interval (which depends on the next talk in the series if using Auto mode).
 
+**Miscellaneous => Overrun/Underrun notifications** - Enable this option to have OnlyT display a pop-up window in the top right of your primary monitor notifying you when the meeting is running significantly behind time or ahead of time. The notification is shown when you stop a timer at the end of a talk (it is then that a reasonable assessment can be made). The notification is only shown if the meeting is off-time by more than 2 minutes or less than 20 minutes.
+
 **Miscellaneous => Logging level** - Select a suitable logging level (default is "Information"). OnlyT records some diagnostic information to a file in the Documents\OnlyT\Logs folder. This may be of some use if you run into problems. Please only use the "Verbose" and "Debug" options when diagnosing issues.
 
 **Miscellaneous => Language** - Choose a user-interface language. Note that you must close down and re-open OnlyT after making a language change.
