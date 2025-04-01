@@ -170,6 +170,12 @@ The "--nosettings" switch can be specified if you want to disable the "Settings"
 
 The "--nomutex" switch allows you to run multiple instances of the application, e.g. if you want to use it as a simple clock display on one monitor and as a timer on another. You should normally ensure that the instances have different "/id" values (see above) so that the settings can be configured independently for each instance.
 
+The "--ndi" switch specifies that the timer window is an NDI source. "--cndi" makes the countdown timer an NDI source.
+
+Use the "/ip=" option to override the remote IP address when using Web Clock and remote control apps (useful if you have multiple networks).
+
+Use the "/docs=" options to override the default OnlyT documents folder (where the logs and timing reports are stored).
+
 Use the "/monitor=" and "/cmonitor=" command-line options to specify the timer and countdown monitors. These settings will override those stored in your program options. Note that the value specified must be a number and should correspond to the location of the monitor as it appears in the list of monitors (see Settings page). For example, if you want to specify that the timer monitor is the one that appears first in the list of displays, specify "/monitor=1".
 
 The "/datetime=" option is generally only used for test purposes. It allows you to override the _real_ date and time and make OnlyT work with a _fictitous_ date and time. For example if you use /datetime="2020-12-01:10:00" OnlyT will assume the date and time at program launch is 1st Dec 2020, 10:00am. Use the 24-hour clock and the exact format shown above.
