@@ -297,6 +297,8 @@ OnlyT returns the following JSON response:
 }
 ```
 
+You cannot modify the duration of a timer that is running.
+
 ## Bell
 
 The timer bell can be sounded by posting to the following URI:
