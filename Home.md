@@ -178,7 +178,9 @@ Use the "/docs=" options to override the default OnlyT documents folder (where t
 
 Use the "/monitor=" and "/cmonitor=" command-line options to specify the timer and countdown monitors. These settings will override those stored in your program options. Note that the value specified must be a number and should correspond to the location of the monitor as it appears in the list of monitors (see Settings page). For example, if you want to specify that the timer monitor is the one that appears first in the list of displays, specify "/monitor=1".
 
-The "/datetime=" option is generally only used for test purposes. It allows you to override the _real_ date and time and make OnlyT work with a _fictitous_ date and time. For example if you use /datetime="2020-12-01:10:00" OnlyT will assume the date and time at program launch is 1st Dec 2020, 10:00am. Use the 24-hour clock and the exact format shown above.
+The "--ntp" switch specifies that the date and time should be taken from the pool.ntp.org time server rather than from your PC's system time. This is overridden by the datetime option (see below).
+
+The "/datetime=" option is generally only used for test purposes. It allows you to override the _real_ date and time and make OnlyT work with a _fictitious_ date and time. For example if you use /datetime="2020-12-01:10:00" OnlyT will assume the date and time at program launch is 1st Dec 2020, 10:00am. Use the 24-hour clock and the format shown above (optionally including seconds, e.g. "2020-12-01:10:00:12").
 
 The "--covisit" command-line argument can be used to set the Circuit visit option. This is more commonly set in the Options page, but the command-line argument opens up some more possibilities.
 
