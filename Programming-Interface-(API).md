@@ -270,6 +270,33 @@ api/v4/timers/[talk id]
 
 For details of the OnlyT response please see above under "Starting a Timer".
 
+### Changing Timer Duration
+
+A POST request to the following URL changes the duration of a timer:
+
+```
+api/v4/timers/[talk id]/duration
+```
+
+The request body is shown below. Specify the required change in seconds:
+
+```
+{
+    "deltaSeconds": -15
+}
+```
+
+OnlyT returns the following JSON response:
+
+```
+{
+    "talkId": 7000,
+    "deltaSeconds": -15,
+    "success": true,
+    "newDurationSecs": 1785
+}
+```
+
 ## Bell
 
 The timer bell can be sounded by posting to the following URI:
