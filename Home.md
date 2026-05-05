@@ -96,6 +96,8 @@ OnlyT has a built-in web server to provide a clock in a web browser (typically o
 
 **Web clock => Enabled** - Check to enable the web clock. You can view the timer (e.g. on a phone or tablet that is connected to the same network as your PC) by browsing to http://[ipaddress]/index (where "ipaddress" is the IP address of your PC). You should ensure that your PC has a static IP address in order to use this feature.
 
+**Web clock => Show seconds in time of day** - Check to show seconds when the time of day is displayed on the web clock.
+
 The URL for the web clock is displayed along with a corresponding QR Code.
 
 ### Remote Apps
@@ -128,11 +130,17 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Meeting countdown => Duration (mins)** - Specify the duration of the countdown timer in minutes. Select from the drop-down list.
 
-**Meeting countdown => Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically.
+**Meeting countdown => Meeting start times** - Specify the start times of your meetings (1 per line). The countdown timer begins automatically. Note that once a meeting has started, subsequent start times will be ignored. Once the meeting ends, i.e. the timer has run for the final item, subsequent start times _will_ trigger the meeting countdown.
 
 ### Miscellaneous
 
+**Miscellaneous => Dark mode** - Check this box to enable a dark-mode user interface.
+
 **Miscellaneous => Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
+
+**Miscellaneous => Show pause button** - Check this box to display the Pause button in the main window. Pause temporarily pauses the current timer.
+
+**Miscellaneous => Allow mouse wheel to adjust timer** - When this box is checked, the mouse wheel can be used to adjust the current timer duration value.
 
 **Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows. Note that if the media window is displayed, Only-T will automatically adopt an 'always on top' mode to prevent the application window getting stuck behind the media window.
 
