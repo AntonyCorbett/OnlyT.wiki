@@ -167,6 +167,7 @@ A GET request sent to the above URI returns the following JSON. It contains 2 ma
         "talkId": [Id of the 'current' talk],
         "targetSeconds": [nominal duration in seconds],
         "isRunning": [true/false],
+        "isPaused": [true/false],
         "timeElapsed": [time elapsed in the form 00:00:00.000],
         "closingSecs": [duration of closing phase of the talk in seconds]
     },
@@ -199,6 +200,7 @@ Values refer to the currently selected talk timer (as it appears in the OnlyT dr
 * talkId - the talk Id.
 * targetSeconds - the nominal duration of the talk in seconds.
 * isRunning - a Boolean value indicating whether the timer is currently running.
+* isPaused - a Boolean value indicating whether the timer is currently paused.
 * timeElapsed - the currently elapsed duration in the form 00:00:00.000 (hours:minutes:seconds.ms).
 * closingSecs - the duration of closing phase of the talk in seconds.
 
@@ -246,6 +248,7 @@ OnlyT returns the following JSON response:
         "talkId": [id of the current talk],
         "targetSeconds": [nominal duration of the current talk in seconds],
         "isRunning": [true/false],
+        "isPaused": [true/false],
         "timeElapsed": [time elapsed in the form 00:00:00.000],
         "closingSecs": [the duration of closing phase of the talk in seconds]
     }
@@ -257,6 +260,7 @@ If `success` is `true`, the timer was successfully started and `currentStatus` r
 * talkId - the talk Id.
 * targetSeconds - the nominal duration of the talk in seconds.
 * isRunning - a Boolean value indicating whether the timer is currently running.
+* isPaused - a Boolean value indicating whether the timer is currently paused.
 * timeElapsed - the currently elapsed duration in the form 00:00:00.000 (hours:minutes:seconds.ms).
 * closingSecs - the duration of closing phase of the talk in seconds/
 
