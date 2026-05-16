@@ -52,7 +52,7 @@ See [[Timing Reports|Timing-Reports]] for additional information.
 
 ### Bell
 
-**Bell => Enabled** - Check this box to enable the timer bell. When applicable, a bell icon is displayed top left of the main window. If a talk runs overtime, the bell sounds (if the "Automatically sound" option is enabled). Alternatively, you can click the icon to sound the bell manually.
+**Bell => Enabled** - Check this box to enable the timer bell. When applicable, a bell icon is displayed top left of the main window. If a talk runs overtime, the bell sounds (if the "Automatically sound" option is enabled). Alternatively, you can click the icon to sound the bell manually. Ringing a bell to signal time-up is not always welcome, so use this feature only after checking with the meeting organisers!
 
 **Bell => Automatically sound** - check this box to have the bell sound automatically.
 
