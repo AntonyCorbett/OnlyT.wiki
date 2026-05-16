@@ -1,4 +1,4 @@
-This page provides brief instructions on using the OnlyT meeting timer software. It runs on Windows 10 and later.
+This page provides brief instructions on using the OnlyT meeting timer software on Windows. The instructions refer to the latest version of the software and may include features that appear in pre-release versions.
 
 See this page translated into [Polish](https://github.com/bergerchemical/OnlyT/wiki/Instrukcja), [Spanish](https://github.com/fprietorossi/OnlyT/wiki).
 
