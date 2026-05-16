@@ -138,11 +138,11 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 **Miscellaneous => Allow count-up toggle** - Check this box to allow the user to toggle between count-up and count-down in the main window (by clicking the small arrow bottom right of the timer panel).
 
-**Miscellaneous => Show pause button** - Check this box to display the Pause button in the main window. Pause temporarily pauses the current timer.
+**Miscellaneous => Show pause button** - Check this box to display the Pause button in the main window. Pause temporarily pauses the current timer. When you pause a talk, you can modify the duration and some settings. Click the Start button to resume. The timer will resume counting from where it left off. If you have adaptive timing enabled, when a talk resumes, its duration is not re-evaluated. However, since adaptive timing is 'wall-clock based', subsequent talk durations will reflect any deficit introduced by pausing the talk.
 
 **Miscellaneous => Allow mouse wheel to adjust timer** - When this box is checked, the mouse wheel can be used to adjust the current timer duration value.
 
-**Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows. Note that if the media window is displayed, Only-T will automatically adopt an 'always on top' mode to prevent the application window getting stuck behind the media window.
+**Miscellaneous => Always on top** - Check this box to allow OnlyT to remain on top of other application windows. Note that if the media window is displayed, Only-T will automatically adopt an 'always on top' mode to prevent the application window from getting stuck behind the media window.
 
 **Miscellaneous => Shrink on minimise** - When checked, this option ensures that the main window is reduced in size rather than minimised to the taskbar (as is typical).
 
