@@ -158,17 +158,19 @@ The URL for the web clock is displayed along with a corresponding QR Code.
 
 # Operation
 
-Start and stop the timer using the button on the main window. When the timer is running, you cannot modify the duration of items, navigate to the settings page, etc. The time counts down in seconds from the initial duration. If the bell is enabled for a talk, a bell icon is displayed top left of the timer amd a bell sounds automatically at the end of the talk's duration. You can click the bell icon to toggle it on or off.
+Start and stop the timer using the button on the main window. When the timer is running, you cannot modify the duration of items, navigate to the settings page, etc. The time counts down in seconds from the initial duration (or up from zero). If the bell is enabled for a talk, a bell icon is displayed top left of the timer, and a bell sounds automatically at the end of the talk's duration. You can click the bell icon to toggle it on or off.
 
-Click the Settings button on the main page to display the Settings page. In the Settings page click the Back button to return to the main page. Settings are saved automatically.
+Click the Settings button on the main page to display the Settings page. In the Settings page, click the Back button to return to the main page. Settings are saved automatically.
 
-If a talk's duration is editable, use the Increment and Decrement buttons to modify the duration in increments of 1 minute. Use Ctrl-click to adjust the timer in 15 second increments, or Shift-click for 5 minute increments.
+If a talk's duration is editable, use the Increment and Decrement buttons to modify the duration in increments of 1 minute. Use Ctrl-click to adjust the timer in 15 second increments, or Shift-click for 5 minute increments. You can also double-click the time, or click the edit button, to edit the duration manually.
 
 When you stop a timer, OnlyT automatically advances to the next talk ready for you to start timing again.
 
 Note that you can't close the application when a timer is active; you must stop the timer first.
 
-Note that the green sector displayed on the analogue clock during timing represents the duration of the current talk. For the sake of clarity, when a talk is over 60 minutes in length, the clock only displays the sector during the final 60 minutes of the talk.
+Note that the green sector displayed on the analogue clock during timing represents the duration of the current talk. For clarity, when a talk is over 60 minutes long, the clock displays only the sector during the final 60 minutes of the talk.
+
+OnlyT uses the system clock as its base time (or a time server if you use the "-ntp" command-line switch described below). Once it is running, any manual change to the system clock has no effect on the time that OnlyT reports.
 
 ## Command-Line Options
 
